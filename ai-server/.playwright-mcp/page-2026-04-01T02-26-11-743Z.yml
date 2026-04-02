@@ -1,0 +1,29 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - img "LOGO" [ref=e7] [cursor=pointer]
+          - button [ref=e8] [cursor=pointer]:
+            - img [ref=e9]
+        - generic [ref=e16]:
+          - navigation
+      - button "AI 작업실 더 똑똑하게! 저와 함께 작업해요!" [ref=e119] [cursor=pointer]:
+        - img [ref=e120]
+        - generic [ref=e125]:
+          - generic [ref=e126]: AI 작업실
+          - generic [ref=e127]: 더 똑똑하게! 저와 함께 작업해요!
+    - separator [ref=e128]
+    - generic [ref=e129]:
+      - banner [ref=e130]:
+        - generic [ref=e131]:
+          - button [ref=e132] [cursor=pointer]:
+            - img [ref=e133]
+          - button [ref=e136] [cursor=pointer]:
+            - img [ref=e137]
+          - button [ref=e140] [cursor=pointer]:
+            - img [ref=e141]
+      - main [ref=e147]
+  - region "Notifications (F8)":
+    - list
+  - alert [ref=e149]

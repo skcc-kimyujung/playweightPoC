@@ -1,0 +1,1052 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - img "LOGO" [ref=e138] [cursor=pointer]
+          - button [ref=e6] [cursor=pointer]:
+            - img [ref=e7]
+        - combobox "프로젝트를 선택하세요" [ref=e141] [cursor=pointer]:
+          - generic [ref=e142]: PIMS-BOX-0003
+          - img [ref=e143]
+        - navigation [ref=e145]:
+          - link "대시보드" [ref=e146] [cursor=pointer]:
+            - /url: /ko
+            - generic [ref=e147]:
+              - img [ref=e148]
+              - generic [ref=e152]: 대시보드
+          - button "내 작업" [ref=e153] [cursor=pointer]:
+            - generic [ref=e154]:
+              - img [ref=e155]
+              - text: 내 작업
+          - link "내 작업 관리" [ref=e2298] [cursor=pointer]:
+            - /url: /ko/mywork-management/mywork/41729
+            - generic [ref=e2299]:
+              - img [ref=e2300]
+              - generic [ref=e2302]: 내 작업 관리
+          - link "내 작업 이력 조회" [ref=e2303] [cursor=pointer]:
+            - /url: /ko/mywork-management/history/42552
+            - generic [ref=e2304]:
+              - img [ref=e2305]
+              - generic [ref=e2307]: 내 작업 이력 조회
+          - link "승인 처리" [ref=e2308] [cursor=pointer]:
+            - /url: /ko/mywork-management/approval/41730
+            - generic [ref=e2309]:
+              - img [ref=e2310]
+              - generic [ref=e2312]: 승인 처리
+          - button "일정 관리" [ref=e158] [cursor=pointer]:
+            - generic [ref=e159]:
+              - img [ref=e160]
+              - text: 일정 관리
+          - button "공정상세 관리" [ref=e162] [cursor=pointer]:
+            - generic [ref=e163]:
+              - img [ref=e164]
+              - text: 공정상세 관리
+          - button "분석" [ref=e899] [cursor=pointer]:
+            - generic [ref=e900]:
+              - img [ref=e915]
+              - text: 분석
+          - link "요구사항 정의" [ref=e917] [cursor=pointer]:
+            - /url: /ko/process-management/analyze/41715
+            - generic [ref=e918]:
+              - img [ref=e919]
+              - generic [ref=e921]: 요구사항 정의
+          - button "설계" [ref=e903] [cursor=pointer]:
+            - generic [ref=e904]:
+              - img [ref=e905]
+              - text: 설계
+          - button "개발" [ref=e907] [cursor=pointer]:
+            - generic [ref=e908]:
+              - img [ref=e909]
+              - text: 개발
+          - button "테스트" [ref=e911] [cursor=pointer]:
+            - generic [ref=e912]:
+              - img [ref=e913]
+              - text: 테스트
+          - button "품질 관리" [ref=e168] [cursor=pointer]:
+            - generic [ref=e169]:
+              - img [ref=e170]
+              - text: 품질 관리
+          - link "생산성 관리" [ref=e172] [cursor=pointer]:
+            - /url: ""
+            - generic [ref=e173]:
+              - img [ref=e174]
+              - generic [ref=e177]: 생산성 관리
+          - button "위험 관리" [ref=e178] [cursor=pointer]:
+            - generic [ref=e179]:
+              - img [ref=e180]
+              - text: 위험 관리
+          - button "의사소통 관리" [ref=e182] [cursor=pointer]:
+            - generic [ref=e183]:
+              - img [ref=e184]
+              - text: 의사소통 관리
+          - button "프로젝트 관리" [ref=e187] [cursor=pointer]:
+            - generic [ref=e188]:
+              - img [ref=e189]
+              - text: 프로젝트 관리
+          - button "사용자 관리" [ref=e192] [cursor=pointer]:
+            - generic [ref=e193]:
+              - img [ref=e194]
+              - text: 사용자 관리
+          - button "시스템 관리" [ref=e197] [cursor=pointer]:
+            - generic [ref=e198]:
+              - img [ref=e199]
+              - text: 시스템 관리
+      - generic [ref=e202]:
+        - button "AI 작업실 더 똑똑하게! 저와 함께 작업해요!" [ref=e204] [cursor=pointer]:
+          - img [ref=e205]
+          - generic [ref=e210]:
+            - generic [ref=e211]: AI 작업실
+            - generic [ref=e212]: 더 똑똑하게! 저와 함께 작업해요!
+        - generic [ref=e214]:
+          - generic [ref=e215]:
+            - generic [ref=e216] [cursor=pointer]:
+              - generic [ref=e217]: 남은 프로젝트 일수
+              - generic [ref=e218]: D-274
+            - img [ref=e219]
+            - img [ref=e222]
+          - generic [ref=e224] [cursor=pointer]:
+            - generic [ref=e225]:
+              - progressbar [ref=e226]
+              - progressbar [ref=e228]
+              - progressbar [ref=e230]
+              - progressbar [ref=e232]
+            - generic [ref=e234]:
+              - generic [ref=e235]: 분석
+              - generic [ref=e236]: 개발
+              - generic [ref=e237]: 테스트
+              - generic [ref=e238]: 설계
+    - separator [ref=e115]
+    - generic [ref=e116]:
+      - banner [ref=e117]:
+        - generic [ref=e118]:
+          - generic [ref=e239] [cursor=pointer]:
+            - generic [ref=e240]: 곽민성2
+            - generic [ref=e242]: PM
+            - generic [ref=e244]: PMO
+            - generic [ref=e246]: PL
+            - generic [ref=e248]: 멤버
+            - generic [ref=e250]: 현장관리
+            - generic [ref=e252]: DAVIS 프로젝트 관리자
+          - button [ref=e119] [cursor=pointer]:
+            - img [ref=e120]
+          - button [ref=e123] [cursor=pointer]:
+            - img [ref=e124]
+          - button [ref=e127] [cursor=pointer]:
+            - img [ref=e128]
+      - main [ref=e922]:
+        - generic [ref=e923]:
+          - generic [ref=e924]:
+            - heading "요구사항 정의" [level=3] [ref=e925]
+            - paragraph [ref=e927]: 요구사항을 정의 하는 화면입니다.
+          - generic [ref=e928]:
+            - button "워크플로 보기" [ref=e929] [cursor=pointer]:
+              - img [ref=e930]
+              - text: 워크플로 보기
+            - button "페이지 복제" [ref=e934] [cursor=pointer]:
+              - img [ref=e935]
+              - text: 페이지 복제
+            - button "페이지 설정" [ref=e938] [cursor=pointer]:
+              - img [ref=e939]
+              - text: 페이지 설정
+        - generic [ref=e951]:
+          - tablist [ref=e952]:
+            - tab "조회" [selected] [ref=e953] [cursor=pointer]:
+              - img [ref=e954]
+              - text: 조회
+            - tab "현황 차트" [ref=e956] [cursor=pointer]:
+              - img [ref=e957]
+              - text: 현황 차트
+          - tabpanel "조회" [ref=e961]:
+            - generic [ref=e962]:
+              - generic [ref=e963]:
+                - generic [ref=e966]:
+                  - generic [ref=e967]:
+                    - generic [ref=e968]:
+                      - button "관리" [ref=e969] [cursor=pointer]:
+                        - generic [ref=e970]: 관리
+                        - img [ref=e971]
+                      - button "필터" [ref=e973] [cursor=pointer]:
+                        - img [ref=e974]
+                        - text: 필터
+                      - generic [ref=e977]:
+                        - textbox "ID, 요구사항명, 대분류" [ref=e978]
+                        - img [ref=e979]
+                      - button [ref=e983] [cursor=pointer]:
+                        - img [ref=e984]
+                    - button "추가하기" [ref=e990] [cursor=pointer]:
+                      - img [ref=e991]
+                      - text: 추가하기
+                  - generic [ref=e994]:
+                    - button "저장" [disabled] [ref=e995]:
+                      - img [ref=e996]
+                      - text: 저장
+                    - button "실적초기화" [disabled] [ref=e1000]:
+                      - img [ref=e1001]
+                      - text: 실적초기화
+                    - button "전체 삭제" [ref=e1004] [cursor=pointer]:
+                      - img [ref=e1005]
+                      - text: 전체 삭제
+                    - button "삭제" [disabled] [ref=e1008]:
+                      - img [ref=e1009]
+                      - text: 삭제
+                - generic [ref=e1012]:
+                  - generic [ref=e1013]:
+                    - generic [ref=e1014]:
+                      - generic [ref=e1015]: 전체
+                      - generic [ref=e1016]: "19"
+                    - generic [ref=e1017]:
+                      - button [ref=e1018] [cursor=pointer]:
+                        - img [ref=e1019]
+                      - button [ref=e1023] [cursor=pointer]:
+                        - img [ref=e1024]
+                      - button [ref=e1028] [cursor=pointer]:
+                        - img [ref=e1029]
+                      - button [ref=e1032] [cursor=pointer]:
+                        - img [ref=e1033]
+                      - button [disabled] [ref=e1034]:
+                        - img [ref=e1035]
+                  - table [ref=e1037]:
+                    - rowgroup [ref=e1038]:
+                      - row "Select all 서브프로젝트 ID 요구사항명 등록유형 요구사항 유형 진행상태 도출단계 난이도 중요도 담당자 작업상태 현재 단계 수행 승인 상태 진척률 일정연계 워크플로 사용여부" [ref=e1039]:
+                        - columnheader "Select all" [ref=e1040]:
+                          - checkbox "Select all" [ref=e2645] [cursor=pointer]
+                        - columnheader "서브프로젝트" [ref=e1044]:
+                          - generic [ref=e1045] [cursor=pointer]:
+                            - text: 서브프로젝트
+                            - img [ref=e1046]
+                        - columnheader "ID" [ref=e1050]:
+                          - generic [ref=e1051] [cursor=pointer]:
+                            - text: ID
+                            - button [ref=e1052]:
+                              - img [ref=e1053]
+                            - img [ref=e1056]
+                        - columnheader "요구사항명" [ref=e1060]:
+                          - generic [ref=e1061] [cursor=pointer]:
+                            - text: 요구사항명
+                            - img [ref=e1062]
+                        - columnheader "등록유형" [ref=e1066]:
+                          - generic [ref=e1067] [cursor=pointer]:
+                            - text: 등록유형
+                            - img [ref=e1068]
+                        - columnheader "요구사항 유형" [ref=e1072]:
+                          - generic [ref=e1073] [cursor=pointer]:
+                            - text: 요구사항 유형
+                            - img [ref=e1074]
+                        - columnheader "진행상태" [ref=e1078]:
+                          - generic [ref=e1079] [cursor=pointer]:
+                            - text: 진행상태
+                            - img [ref=e1080]
+                        - columnheader "도출단계" [ref=e1084]:
+                          - generic [ref=e1085] [cursor=pointer]:
+                            - text: 도출단계
+                            - img [ref=e1086]
+                        - columnheader "난이도" [ref=e1090]:
+                          - generic [ref=e1091] [cursor=pointer]:
+                            - text: 난이도
+                            - img [ref=e1092]
+                        - columnheader "중요도" [ref=e1096]:
+                          - generic [ref=e1097] [cursor=pointer]:
+                            - text: 중요도
+                            - img [ref=e1098]
+                        - columnheader "담당자" [ref=e1102]:
+                          - generic [ref=e1103] [cursor=pointer]:
+                            - text: 담당자
+                            - img [ref=e1104]
+                        - columnheader "작업상태" [ref=e1108]:
+                          - generic [ref=e1109] [cursor=pointer]:
+                            - text: 작업상태
+                            - button [ref=e1110]:
+                              - img [ref=e1111]
+                            - img [ref=e1114]
+                        - columnheader "현재 단계" [ref=e1118]:
+                          - generic [ref=e1119] [cursor=pointer]:
+                            - text: 현재 단계
+                            - img [ref=e1120]
+                        - columnheader "수행" [ref=e1124]:
+                          - generic [ref=e1125]: 수행
+                        - columnheader "승인 상태" [ref=e1127]:
+                          - generic [ref=e1128] [cursor=pointer]:
+                            - text: 승인 상태
+                            - img [ref=e1129]
+                        - columnheader "진척률" [ref=e1133]:
+                          - generic [ref=e1134] [cursor=pointer]:
+                            - text: 진척률
+                            - img [ref=e1135]
+                        - columnheader "일정연계" [ref=e1139]:
+                          - generic [ref=e1140] [cursor=pointer]:
+                            - text: 일정연계
+                            - img [ref=e1141]
+                        - columnheader "워크플로" [ref=e1145]:
+                          - generic [ref=e1146] [cursor=pointer]:
+                            - text: 워크플로
+                            - img [ref=e1147]
+                        - columnheader "사용여부" [ref=e1151]:
+                          - generic [ref=e1152] [cursor=pointer]:
+                            - text: 사용여부
+                            - img [ref=e1153]
+                    - rowgroup [ref=e1157]:
+                      - row "Select row 관리 REQ-000027 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 16.67 분석연계 요구사항 정의 표준 Y" [ref=e2646]:
+                        - cell "Select row" [ref=e2647]:
+                          - checkbox "Select row" [ref=e2649] [cursor=pointer]
+                        - cell "관리" [ref=e2650] [cursor=pointer]:
+                          - generic [ref=e2651]: 관리
+                        - cell "REQ-000027" [ref=e2652] [cursor=pointer]:
+                          - generic [ref=e2653]: REQ-000027
+                        - cell "테스트" [ref=e2654] [cursor=pointer]:
+                          - generic [ref=e2656]: 테스트
+                        - cell "신규(최초)" [ref=e2657] [cursor=pointer]:
+                          - generic [ref=e2659]: 신규(최초)
+                        - cell "기능" [ref=e2660] [cursor=pointer]:
+                          - generic [ref=e2662]: 기능
+                        - cell "수용" [ref=e2663] [cursor=pointer]:
+                          - generic [ref=e2665]: 수용
+                        - cell "분석" [ref=e2666] [cursor=pointer]:
+                          - generic [ref=e2668]: 분석
+                        - cell "하" [ref=e2669] [cursor=pointer]:
+                          - generic [ref=e2671]: 하
+                        - cell "하" [ref=e2672] [cursor=pointer]:
+                          - generic [ref=e2674]: 하
+                        - cell "곽민성2" [ref=e2675] [cursor=pointer]:
+                          - generic [ref=e2676]: 곽민성2
+                        - cell "지연" [ref=e2677] [cursor=pointer]:
+                          - generic [ref=e2681]: 지연
+                        - cell "미착수 (0%)" [ref=e2682] [cursor=pointer]:
+                          - generic [ref=e2683]:
+                            - img [ref=e2686]
+                            - generic [ref=e2688]: 미착수
+                            - generic [ref=e2690]: (0%)
+                        - cell [ref=e2691] [cursor=pointer]:
+                          - combobox [ref=e2695]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e2696]
+                        - cell [ref=e2698] [cursor=pointer]
+                        - cell "0.00 16.67" [ref=e2699] [cursor=pointer]:
+                          - generic [ref=e2700]:
+                            - generic [ref=e2701]: "0.00"
+                            - progressbar [ref=e2702]
+                            - generic [ref=e2705]: "16.67"
+                        - cell "분석연계" [ref=e2706] [cursor=pointer]:
+                          - generic [ref=e2708]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e2709] [cursor=pointer]:
+                          - generic [ref=e2710]: 요구사항 정의 표준
+                        - cell "Y" [ref=e2711] [cursor=pointer]:
+                          - generic [ref=e2713]: "Y"
+                      - row "Select row 관리 REQ-000026 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 16.67 분석연계 요구사항 정의 표준 Y" [ref=e2714]:
+                        - cell "Select row" [ref=e2715]:
+                          - checkbox "Select row" [ref=e2717] [cursor=pointer]
+                        - cell "관리" [ref=e2718] [cursor=pointer]:
+                          - generic [ref=e2719]: 관리
+                        - cell "REQ-000026" [ref=e2720] [cursor=pointer]:
+                          - generic [ref=e2721]: REQ-000026
+                        - cell "테스트" [ref=e2722] [cursor=pointer]:
+                          - generic [ref=e2724]: 테스트
+                        - cell "신규(최초)" [ref=e2725] [cursor=pointer]:
+                          - generic [ref=e2727]: 신규(최초)
+                        - cell "기능" [ref=e2728] [cursor=pointer]:
+                          - generic [ref=e2730]: 기능
+                        - cell "수용" [ref=e2731] [cursor=pointer]:
+                          - generic [ref=e2733]: 수용
+                        - cell "분석" [ref=e2734] [cursor=pointer]:
+                          - generic [ref=e2736]: 분석
+                        - cell "하" [ref=e2737] [cursor=pointer]:
+                          - generic [ref=e2739]: 하
+                        - cell "하" [ref=e2740] [cursor=pointer]:
+                          - generic [ref=e2742]: 하
+                        - cell "곽민성2" [ref=e2743] [cursor=pointer]:
+                          - generic [ref=e2744]: 곽민성2
+                        - cell "지연" [ref=e2745] [cursor=pointer]:
+                          - generic [ref=e2749]: 지연
+                        - cell "미착수 (0%)" [ref=e2750] [cursor=pointer]:
+                          - generic [ref=e2751]:
+                            - img [ref=e2754]
+                            - generic [ref=e2756]: 미착수
+                            - generic [ref=e2758]: (0%)
+                        - cell [ref=e2759] [cursor=pointer]:
+                          - combobox [ref=e2763]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e2764]
+                        - cell [ref=e2766] [cursor=pointer]
+                        - cell "0.00 16.67" [ref=e2767] [cursor=pointer]:
+                          - generic [ref=e2768]:
+                            - generic [ref=e2769]: "0.00"
+                            - progressbar [ref=e2770]
+                            - generic [ref=e2773]: "16.67"
+                        - cell "분석연계" [ref=e2774] [cursor=pointer]:
+                          - generic [ref=e2776]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e2777] [cursor=pointer]:
+                          - generic [ref=e2778]: 요구사항 정의 표준
+                        - cell "Y" [ref=e2779] [cursor=pointer]:
+                          - generic [ref=e2781]: "Y"
+                      - row "Select row 관리 REQ-000025 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 16.67 분석연계 요구사항 정의 표준 Y" [ref=e2782]:
+                        - cell "Select row" [ref=e2783]:
+                          - checkbox "Select row" [ref=e2785] [cursor=pointer]
+                        - cell "관리" [ref=e2786] [cursor=pointer]:
+                          - generic [ref=e2787]: 관리
+                        - cell "REQ-000025" [ref=e2788] [cursor=pointer]:
+                          - generic [ref=e2789]: REQ-000025
+                        - cell "테스트" [ref=e2790] [cursor=pointer]:
+                          - generic [ref=e2792]: 테스트
+                        - cell "신규(최초)" [ref=e2793] [cursor=pointer]:
+                          - generic [ref=e2795]: 신규(최초)
+                        - cell "기능" [ref=e2796] [cursor=pointer]:
+                          - generic [ref=e2798]: 기능
+                        - cell "수용" [ref=e2799] [cursor=pointer]:
+                          - generic [ref=e2801]: 수용
+                        - cell "분석" [ref=e2802] [cursor=pointer]:
+                          - generic [ref=e2804]: 분석
+                        - cell "하" [ref=e2805] [cursor=pointer]:
+                          - generic [ref=e2807]: 하
+                        - cell "하" [ref=e2808] [cursor=pointer]:
+                          - generic [ref=e2810]: 하
+                        - cell "곽민성2" [ref=e2811] [cursor=pointer]:
+                          - generic [ref=e2812]: 곽민성2
+                        - cell "지연" [ref=e2813] [cursor=pointer]:
+                          - generic [ref=e2817]: 지연
+                        - cell "미착수 (0%)" [ref=e2818] [cursor=pointer]:
+                          - generic [ref=e2819]:
+                            - img [ref=e2822]
+                            - generic [ref=e2824]: 미착수
+                            - generic [ref=e2826]: (0%)
+                        - cell [ref=e2827] [cursor=pointer]:
+                          - combobox [ref=e2831]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e2832]
+                        - cell [ref=e2834] [cursor=pointer]
+                        - cell "0.00 16.67" [ref=e2835] [cursor=pointer]:
+                          - generic [ref=e2836]:
+                            - generic [ref=e2837]: "0.00"
+                            - progressbar [ref=e2838]
+                            - generic [ref=e2841]: "16.67"
+                        - cell "분석연계" [ref=e2842] [cursor=pointer]:
+                          - generic [ref=e2844]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e2845] [cursor=pointer]:
+                          - generic [ref=e2846]: 요구사항 정의 표준
+                        - cell "Y" [ref=e2847] [cursor=pointer]:
+                          - generic [ref=e2849]: "Y"
+                      - row "Select row 관리 REQ-000024 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 33.33 분석연계 요구사항 정의 표준 Y" [ref=e2850]:
+                        - cell "Select row" [ref=e2851]:
+                          - checkbox "Select row" [ref=e2853] [cursor=pointer]
+                        - cell "관리" [ref=e2854] [cursor=pointer]:
+                          - generic [ref=e2855]: 관리
+                        - cell "REQ-000024" [ref=e2856] [cursor=pointer]:
+                          - generic [ref=e2857]: REQ-000024
+                        - cell "테스트" [ref=e2858] [cursor=pointer]:
+                          - generic [ref=e2860]: 테스트
+                        - cell "신규(최초)" [ref=e2861] [cursor=pointer]:
+                          - generic [ref=e2863]: 신규(최초)
+                        - cell "기능" [ref=e2864] [cursor=pointer]:
+                          - generic [ref=e2866]: 기능
+                        - cell "수용" [ref=e2867] [cursor=pointer]:
+                          - generic [ref=e2869]: 수용
+                        - cell "분석" [ref=e2870] [cursor=pointer]:
+                          - generic [ref=e2872]: 분석
+                        - cell "하" [ref=e2873] [cursor=pointer]:
+                          - generic [ref=e2875]: 하
+                        - cell "하" [ref=e2876] [cursor=pointer]:
+                          - generic [ref=e2878]: 하
+                        - cell "곽민성2" [ref=e2879] [cursor=pointer]:
+                          - generic [ref=e2880]: 곽민성2
+                        - cell "지연" [ref=e2881] [cursor=pointer]:
+                          - generic [ref=e2885]: 지연
+                        - cell "미착수 (0%)" [ref=e2886] [cursor=pointer]:
+                          - generic [ref=e2887]:
+                            - img [ref=e2890]
+                            - generic [ref=e2892]: 미착수
+                            - generic [ref=e2894]: (0%)
+                        - cell [ref=e2895] [cursor=pointer]:
+                          - combobox [ref=e2899]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e2900]
+                        - cell [ref=e2902] [cursor=pointer]
+                        - cell "0.00 33.33" [ref=e2903] [cursor=pointer]:
+                          - generic [ref=e2904]:
+                            - generic [ref=e2905]: "0.00"
+                            - progressbar [ref=e2906]
+                            - generic [ref=e2909]: "33.33"
+                        - cell "분석연계" [ref=e2910] [cursor=pointer]:
+                          - generic [ref=e2912]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e2913] [cursor=pointer]:
+                          - generic [ref=e2914]: 요구사항 정의 표준
+                        - cell "Y" [ref=e2915] [cursor=pointer]:
+                          - generic [ref=e2917]: "Y"
+                      - row "Select row 관리 REQ-000023 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 33.33 분석연계 요구사항 정의 표준 Y" [ref=e2918]:
+                        - cell "Select row" [ref=e2919]:
+                          - checkbox "Select row" [ref=e2921] [cursor=pointer]
+                        - cell "관리" [ref=e2922] [cursor=pointer]:
+                          - generic [ref=e2923]: 관리
+                        - cell "REQ-000023" [ref=e2924] [cursor=pointer]:
+                          - generic [ref=e2925]: REQ-000023
+                        - cell "테스트" [ref=e2926] [cursor=pointer]:
+                          - generic [ref=e2928]: 테스트
+                        - cell "신규(최초)" [ref=e2929] [cursor=pointer]:
+                          - generic [ref=e2931]: 신규(최초)
+                        - cell "기능" [ref=e2932] [cursor=pointer]:
+                          - generic [ref=e2934]: 기능
+                        - cell "수용" [ref=e2935] [cursor=pointer]:
+                          - generic [ref=e2937]: 수용
+                        - cell "분석" [ref=e2938] [cursor=pointer]:
+                          - generic [ref=e2940]: 분석
+                        - cell "하" [ref=e2941] [cursor=pointer]:
+                          - generic [ref=e2943]: 하
+                        - cell "하" [ref=e2944] [cursor=pointer]:
+                          - generic [ref=e2946]: 하
+                        - cell "곽민성2" [ref=e2947] [cursor=pointer]:
+                          - generic [ref=e2948]: 곽민성2
+                        - cell "지연" [ref=e2949] [cursor=pointer]:
+                          - generic [ref=e2953]: 지연
+                        - cell "미착수 (0%)" [ref=e2954] [cursor=pointer]:
+                          - generic [ref=e2955]:
+                            - img [ref=e2958]
+                            - generic [ref=e2960]: 미착수
+                            - generic [ref=e2962]: (0%)
+                        - cell [ref=e2963] [cursor=pointer]:
+                          - combobox [ref=e2967]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e2968]
+                        - cell [ref=e2970] [cursor=pointer]
+                        - cell "0.00 33.33" [ref=e2971] [cursor=pointer]:
+                          - generic [ref=e2972]:
+                            - generic [ref=e2973]: "0.00"
+                            - progressbar [ref=e2974]
+                            - generic [ref=e2977]: "33.33"
+                        - cell "분석연계" [ref=e2978] [cursor=pointer]:
+                          - generic [ref=e2980]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e2981] [cursor=pointer]:
+                          - generic [ref=e2982]: 요구사항 정의 표준
+                        - cell "Y" [ref=e2983] [cursor=pointer]:
+                          - generic [ref=e2985]: "Y"
+                      - row "Select row 관리 REQ-000022 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 33.33 분석연계 요구사항 정의 표준 Y" [ref=e2986]:
+                        - cell "Select row" [ref=e2987]:
+                          - checkbox "Select row" [ref=e2989] [cursor=pointer]
+                        - cell "관리" [ref=e2990] [cursor=pointer]:
+                          - generic [ref=e2991]: 관리
+                        - cell "REQ-000022" [ref=e2992] [cursor=pointer]:
+                          - generic [ref=e2993]: REQ-000022
+                        - cell "테스트" [ref=e2994] [cursor=pointer]:
+                          - generic [ref=e2996]: 테스트
+                        - cell "신규(최초)" [ref=e2997] [cursor=pointer]:
+                          - generic [ref=e2999]: 신규(최초)
+                        - cell "기능" [ref=e3000] [cursor=pointer]:
+                          - generic [ref=e3002]: 기능
+                        - cell "수용" [ref=e3003] [cursor=pointer]:
+                          - generic [ref=e3005]: 수용
+                        - cell "분석" [ref=e3006] [cursor=pointer]:
+                          - generic [ref=e3008]: 분석
+                        - cell "하" [ref=e3009] [cursor=pointer]:
+                          - generic [ref=e3011]: 하
+                        - cell "하" [ref=e3012] [cursor=pointer]:
+                          - generic [ref=e3014]: 하
+                        - cell "곽민성2" [ref=e3015] [cursor=pointer]:
+                          - generic [ref=e3016]: 곽민성2
+                        - cell "지연" [ref=e3017] [cursor=pointer]:
+                          - generic [ref=e3021]: 지연
+                        - cell "미착수 (0%)" [ref=e3022] [cursor=pointer]:
+                          - generic [ref=e3023]:
+                            - img [ref=e3026]
+                            - generic [ref=e3028]: 미착수
+                            - generic [ref=e3030]: (0%)
+                        - cell [ref=e3031] [cursor=pointer]:
+                          - combobox [ref=e3035]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e3036]
+                        - cell [ref=e3038] [cursor=pointer]
+                        - cell "0.00 33.33" [ref=e3039] [cursor=pointer]:
+                          - generic [ref=e3040]:
+                            - generic [ref=e3041]: "0.00"
+                            - progressbar [ref=e3042]
+                            - generic [ref=e3045]: "33.33"
+                        - cell "분석연계" [ref=e3046] [cursor=pointer]:
+                          - generic [ref=e3048]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e3049] [cursor=pointer]:
+                          - generic [ref=e3050]: 요구사항 정의 표준
+                        - cell "Y" [ref=e3051] [cursor=pointer]:
+                          - generic [ref=e3053]: "Y"
+                      - row "Select row 관리 REQ-000021 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 50.00 분석연계 요구사항 정의 표준 Y" [ref=e3054]:
+                        - cell "Select row" [ref=e3055]:
+                          - checkbox "Select row" [ref=e3057] [cursor=pointer]
+                        - cell "관리" [ref=e3058] [cursor=pointer]:
+                          - generic [ref=e3059]: 관리
+                        - cell "REQ-000021" [ref=e3060] [cursor=pointer]:
+                          - generic [ref=e3061]: REQ-000021
+                        - cell "테스트" [ref=e3062] [cursor=pointer]:
+                          - generic [ref=e3064]: 테스트
+                        - cell "신규(최초)" [ref=e3065] [cursor=pointer]:
+                          - generic [ref=e3067]: 신규(최초)
+                        - cell "기능" [ref=e3068] [cursor=pointer]:
+                          - generic [ref=e3070]: 기능
+                        - cell "수용" [ref=e3071] [cursor=pointer]:
+                          - generic [ref=e3073]: 수용
+                        - cell "분석" [ref=e3074] [cursor=pointer]:
+                          - generic [ref=e3076]: 분석
+                        - cell "하" [ref=e3077] [cursor=pointer]:
+                          - generic [ref=e3079]: 하
+                        - cell "하" [ref=e3080] [cursor=pointer]:
+                          - generic [ref=e3082]: 하
+                        - cell "곽민성2" [ref=e3083] [cursor=pointer]:
+                          - generic [ref=e3084]: 곽민성2
+                        - cell "지연" [ref=e3085] [cursor=pointer]:
+                          - generic [ref=e3089]: 지연
+                        - cell "미착수 (0%)" [ref=e3090] [cursor=pointer]:
+                          - generic [ref=e3091]:
+                            - img [ref=e3094]
+                            - generic [ref=e3096]: 미착수
+                            - generic [ref=e3098]: (0%)
+                        - cell [ref=e3099] [cursor=pointer]:
+                          - combobox [ref=e3103]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e3104]
+                        - cell [ref=e3106] [cursor=pointer]
+                        - cell "0.00 50.00" [ref=e3107] [cursor=pointer]:
+                          - generic [ref=e3108]:
+                            - generic [ref=e3109]: "0.00"
+                            - progressbar [ref=e3110]
+                            - generic [ref=e3113]: "50.00"
+                        - cell "분석연계" [ref=e3114] [cursor=pointer]:
+                          - generic [ref=e3116]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e3117] [cursor=pointer]:
+                          - generic [ref=e3118]: 요구사항 정의 표준
+                        - cell "Y" [ref=e3119] [cursor=pointer]:
+                          - generic [ref=e3121]: "Y"
+                      - row "Select row 관리 REQ-000020 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 50.00 분석연계 요구사항 정의 표준 Y" [ref=e3122]:
+                        - cell "Select row" [ref=e3123]:
+                          - checkbox "Select row" [ref=e3125] [cursor=pointer]
+                        - cell "관리" [ref=e3126] [cursor=pointer]:
+                          - generic [ref=e3127]: 관리
+                        - cell "REQ-000020" [ref=e3128] [cursor=pointer]:
+                          - generic [ref=e3129]: REQ-000020
+                        - cell "테스트" [ref=e3130] [cursor=pointer]:
+                          - generic [ref=e3132]: 테스트
+                        - cell "신규(최초)" [ref=e3133] [cursor=pointer]:
+                          - generic [ref=e3135]: 신규(최초)
+                        - cell "기능" [ref=e3136] [cursor=pointer]:
+                          - generic [ref=e3138]: 기능
+                        - cell "수용" [ref=e3139] [cursor=pointer]:
+                          - generic [ref=e3141]: 수용
+                        - cell "분석" [ref=e3142] [cursor=pointer]:
+                          - generic [ref=e3144]: 분석
+                        - cell "하" [ref=e3145] [cursor=pointer]:
+                          - generic [ref=e3147]: 하
+                        - cell "하" [ref=e3148] [cursor=pointer]:
+                          - generic [ref=e3150]: 하
+                        - cell "곽민성2" [ref=e3151] [cursor=pointer]:
+                          - generic [ref=e3152]: 곽민성2
+                        - cell "지연" [ref=e3153] [cursor=pointer]:
+                          - generic [ref=e3157]: 지연
+                        - cell "미착수 (0%)" [ref=e3158] [cursor=pointer]:
+                          - generic [ref=e3159]:
+                            - img [ref=e3162]
+                            - generic [ref=e3164]: 미착수
+                            - generic [ref=e3166]: (0%)
+                        - cell [ref=e3167] [cursor=pointer]:
+                          - combobox [ref=e3171]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e3172]
+                        - cell [ref=e3174] [cursor=pointer]
+                        - cell "0.00 50.00" [ref=e3175] [cursor=pointer]:
+                          - generic [ref=e3176]:
+                            - generic [ref=e3177]: "0.00"
+                            - progressbar [ref=e3178]
+                            - generic [ref=e3181]: "50.00"
+                        - cell "분석연계" [ref=e3182] [cursor=pointer]:
+                          - generic [ref=e3184]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e3185] [cursor=pointer]:
+                          - generic [ref=e3186]: 요구사항 정의 표준
+                        - cell "Y" [ref=e3187] [cursor=pointer]:
+                          - generic [ref=e3189]: "Y"
+                      - row "Select row 관리 REQ-000019 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 50.00 분석연계 요구사항 정의 표준 Y" [ref=e3190]:
+                        - cell "Select row" [ref=e3191]:
+                          - checkbox "Select row" [ref=e3193] [cursor=pointer]
+                        - cell "관리" [ref=e3194] [cursor=pointer]:
+                          - generic [ref=e3195]: 관리
+                        - cell "REQ-000019" [ref=e3196] [cursor=pointer]:
+                          - generic [ref=e3197]: REQ-000019
+                        - cell "테스트" [ref=e3198] [cursor=pointer]:
+                          - generic [ref=e3200]: 테스트
+                        - cell "신규(최초)" [ref=e3201] [cursor=pointer]:
+                          - generic [ref=e3203]: 신규(최초)
+                        - cell "기능" [ref=e3204] [cursor=pointer]:
+                          - generic [ref=e3206]: 기능
+                        - cell "수용" [ref=e3207] [cursor=pointer]:
+                          - generic [ref=e3209]: 수용
+                        - cell "분석" [ref=e3210] [cursor=pointer]:
+                          - generic [ref=e3212]: 분석
+                        - cell "하" [ref=e3213] [cursor=pointer]:
+                          - generic [ref=e3215]: 하
+                        - cell "하" [ref=e3216] [cursor=pointer]:
+                          - generic [ref=e3218]: 하
+                        - cell "곽민성2" [ref=e3219] [cursor=pointer]:
+                          - generic [ref=e3220]: 곽민성2
+                        - cell "지연" [ref=e3221] [cursor=pointer]:
+                          - generic [ref=e3225]: 지연
+                        - cell "미착수 (0%)" [ref=e3226] [cursor=pointer]:
+                          - generic [ref=e3227]:
+                            - img [ref=e3230]
+                            - generic [ref=e3232]: 미착수
+                            - generic [ref=e3234]: (0%)
+                        - cell [ref=e3235] [cursor=pointer]:
+                          - combobox [ref=e3239]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e3240]
+                        - cell [ref=e3242] [cursor=pointer]
+                        - cell "0.00 50.00" [ref=e3243] [cursor=pointer]:
+                          - generic [ref=e3244]:
+                            - generic [ref=e3245]: "0.00"
+                            - progressbar [ref=e3246]
+                            - generic [ref=e3249]: "50.00"
+                        - cell "분석연계" [ref=e3250] [cursor=pointer]:
+                          - generic [ref=e3252]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e3253] [cursor=pointer]:
+                          - generic [ref=e3254]: 요구사항 정의 표준
+                        - cell "Y" [ref=e3255] [cursor=pointer]:
+                          - generic [ref=e3257]: "Y"
+                      - row "Select row 관리 REQ-000018 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 50.00 분석연계 요구사항 정의 표준 Y" [ref=e3258]:
+                        - cell "Select row" [ref=e3259]:
+                          - checkbox "Select row" [ref=e3261] [cursor=pointer]
+                        - cell "관리" [ref=e3262] [cursor=pointer]:
+                          - generic [ref=e3263]: 관리
+                        - cell "REQ-000018" [ref=e3264] [cursor=pointer]:
+                          - generic [ref=e3265]: REQ-000018
+                        - cell "테스트" [ref=e3266] [cursor=pointer]:
+                          - generic [ref=e3268]: 테스트
+                        - cell "신규(최초)" [ref=e3269] [cursor=pointer]:
+                          - generic [ref=e3271]: 신규(최초)
+                        - cell "기능" [ref=e3272] [cursor=pointer]:
+                          - generic [ref=e3274]: 기능
+                        - cell "수용" [ref=e3275] [cursor=pointer]:
+                          - generic [ref=e3277]: 수용
+                        - cell "분석" [ref=e3278] [cursor=pointer]:
+                          - generic [ref=e3280]: 분석
+                        - cell "하" [ref=e3281] [cursor=pointer]:
+                          - generic [ref=e3283]: 하
+                        - cell "하" [ref=e3284] [cursor=pointer]:
+                          - generic [ref=e3286]: 하
+                        - cell "곽민성2" [ref=e3287] [cursor=pointer]:
+                          - generic [ref=e3288]: 곽민성2
+                        - cell "지연" [ref=e3289] [cursor=pointer]:
+                          - generic [ref=e3293]: 지연
+                        - cell "미착수 (0%)" [ref=e3294] [cursor=pointer]:
+                          - generic [ref=e3295]:
+                            - img [ref=e3298]
+                            - generic [ref=e3300]: 미착수
+                            - generic [ref=e3302]: (0%)
+                        - cell [ref=e3303] [cursor=pointer]:
+                          - combobox [ref=e3307]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e3308]
+                        - cell [ref=e3310] [cursor=pointer]
+                        - cell "0.00 50.00" [ref=e3311] [cursor=pointer]:
+                          - generic [ref=e3312]:
+                            - generic [ref=e3313]: "0.00"
+                            - progressbar [ref=e3314]
+                            - generic [ref=e3317]: "50.00"
+                        - cell "분석연계" [ref=e3318] [cursor=pointer]:
+                          - generic [ref=e3320]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e3321] [cursor=pointer]:
+                          - generic [ref=e3322]: 요구사항 정의 표준
+                        - cell "Y" [ref=e3323] [cursor=pointer]:
+                          - generic [ref=e3325]: "Y"
+                      - row "Select row 관리 REQ-000017 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 50.00 분석연계 요구사항 정의 표준 Y" [ref=e3326]:
+                        - cell "Select row" [ref=e3327]:
+                          - checkbox "Select row" [ref=e3329] [cursor=pointer]
+                        - cell "관리" [ref=e3330] [cursor=pointer]:
+                          - generic [ref=e3331]: 관리
+                        - cell "REQ-000017" [ref=e3332] [cursor=pointer]:
+                          - generic [ref=e3333]: REQ-000017
+                        - cell "테스트" [ref=e3334] [cursor=pointer]:
+                          - generic [ref=e3336]: 테스트
+                        - cell "신규(최초)" [ref=e3337] [cursor=pointer]:
+                          - generic [ref=e3339]: 신규(최초)
+                        - cell "기능" [ref=e3340] [cursor=pointer]:
+                          - generic [ref=e3342]: 기능
+                        - cell "수용" [ref=e3343] [cursor=pointer]:
+                          - generic [ref=e3345]: 수용
+                        - cell "분석" [ref=e3346] [cursor=pointer]:
+                          - generic [ref=e3348]: 분석
+                        - cell "하" [ref=e3349] [cursor=pointer]:
+                          - generic [ref=e3351]: 하
+                        - cell "하" [ref=e3352] [cursor=pointer]:
+                          - generic [ref=e3354]: 하
+                        - cell "곽민성2" [ref=e3355] [cursor=pointer]:
+                          - generic [ref=e3356]: 곽민성2
+                        - cell "지연" [ref=e3357] [cursor=pointer]:
+                          - generic [ref=e3361]: 지연
+                        - cell "미착수 (0%)" [ref=e3362] [cursor=pointer]:
+                          - generic [ref=e3363]:
+                            - img [ref=e3366]
+                            - generic [ref=e3368]: 미착수
+                            - generic [ref=e3370]: (0%)
+                        - cell [ref=e3371] [cursor=pointer]:
+                          - combobox [ref=e3375]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e3376]
+                        - cell [ref=e3378] [cursor=pointer]
+                        - cell "0.00 50.00" [ref=e3379] [cursor=pointer]:
+                          - generic [ref=e3380]:
+                            - generic [ref=e3381]: "0.00"
+                            - progressbar [ref=e3382]
+                            - generic [ref=e3385]: "50.00"
+                        - cell "분석연계" [ref=e3386] [cursor=pointer]:
+                          - generic [ref=e3388]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e3389] [cursor=pointer]:
+                          - generic [ref=e3390]: 요구사항 정의 표준
+                        - cell "Y" [ref=e3391] [cursor=pointer]:
+                          - generic [ref=e3393]: "Y"
+                      - row "Select row 관리 REQ-000016 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 100.00 분석연계 요구사항 정의 표준 Y" [ref=e3394]:
+                        - cell "Select row" [ref=e3395]:
+                          - checkbox "Select row" [ref=e3397] [cursor=pointer]
+                        - cell "관리" [ref=e3398] [cursor=pointer]:
+                          - generic [ref=e3399]: 관리
+                        - cell "REQ-000016" [ref=e3400] [cursor=pointer]:
+                          - generic [ref=e3401]: REQ-000016
+                        - cell "테스트" [ref=e3402] [cursor=pointer]:
+                          - generic [ref=e3404]: 테스트
+                        - cell "신규(최초)" [ref=e3405] [cursor=pointer]:
+                          - generic [ref=e3407]: 신규(최초)
+                        - cell "기능" [ref=e3408] [cursor=pointer]:
+                          - generic [ref=e3410]: 기능
+                        - cell "수용" [ref=e3411] [cursor=pointer]:
+                          - generic [ref=e3413]: 수용
+                        - cell "분석" [ref=e3414] [cursor=pointer]:
+                          - generic [ref=e3416]: 분석
+                        - cell "하" [ref=e3417] [cursor=pointer]:
+                          - generic [ref=e3419]: 하
+                        - cell "하" [ref=e3420] [cursor=pointer]:
+                          - generic [ref=e3422]: 하
+                        - cell "곽민성2" [ref=e3423] [cursor=pointer]:
+                          - generic [ref=e3424]: 곽민성2
+                        - cell "지연" [ref=e3425] [cursor=pointer]:
+                          - generic [ref=e3429]: 지연
+                        - cell "미착수 (0%)" [ref=e3430] [cursor=pointer]:
+                          - generic [ref=e3431]:
+                            - img [ref=e3434]
+                            - generic [ref=e3436]: 미착수
+                            - generic [ref=e3438]: (0%)
+                        - cell [ref=e3439] [cursor=pointer]:
+                          - combobox [ref=e3443]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e3444]
+                        - cell [ref=e3446] [cursor=pointer]
+                        - cell "0.00 100.00" [ref=e3447] [cursor=pointer]:
+                          - generic [ref=e3448]:
+                            - generic [ref=e3449]: "0.00"
+                            - progressbar [ref=e3450]
+                            - generic [ref=e3453]: "100.00"
+                        - cell "분석연계" [ref=e3454] [cursor=pointer]:
+                          - generic [ref=e3456]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e3457] [cursor=pointer]:
+                          - generic [ref=e3458]: 요구사항 정의 표준
+                        - cell "Y" [ref=e3459] [cursor=pointer]:
+                          - generic [ref=e3461]: "Y"
+                      - row "Select row 관리 REQ-000015 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 100.00 분석연계 요구사항 정의 표준 Y" [ref=e3462]:
+                        - cell "Select row" [ref=e3463]:
+                          - checkbox "Select row" [ref=e3465] [cursor=pointer]
+                        - cell "관리" [ref=e3466] [cursor=pointer]:
+                          - generic [ref=e3467]: 관리
+                        - cell "REQ-000015" [ref=e3468] [cursor=pointer]:
+                          - generic [ref=e3469]: REQ-000015
+                        - cell "테스트" [ref=e3470] [cursor=pointer]:
+                          - generic [ref=e3472]: 테스트
+                        - cell "신규(최초)" [ref=e3473] [cursor=pointer]:
+                          - generic [ref=e3475]: 신규(최초)
+                        - cell "기능" [ref=e3476] [cursor=pointer]:
+                          - generic [ref=e3478]: 기능
+                        - cell "수용" [ref=e3479] [cursor=pointer]:
+                          - generic [ref=e3481]: 수용
+                        - cell "분석" [ref=e3482] [cursor=pointer]:
+                          - generic [ref=e3484]: 분석
+                        - cell "하" [ref=e3485] [cursor=pointer]:
+                          - generic [ref=e3487]: 하
+                        - cell "하" [ref=e3488] [cursor=pointer]:
+                          - generic [ref=e3490]: 하
+                        - cell "곽민성2" [ref=e3491] [cursor=pointer]:
+                          - generic [ref=e3492]: 곽민성2
+                        - cell "지연" [ref=e3493] [cursor=pointer]:
+                          - generic [ref=e3497]: 지연
+                        - cell "미착수 (0%)" [ref=e3498] [cursor=pointer]:
+                          - generic [ref=e3499]:
+                            - img [ref=e3502]
+                            - generic [ref=e3504]: 미착수
+                            - generic [ref=e3506]: (0%)
+                        - cell [ref=e3507] [cursor=pointer]:
+                          - combobox [ref=e3511]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e3512]
+                        - cell [ref=e3514] [cursor=pointer]
+                        - cell "0.00 100.00" [ref=e3515] [cursor=pointer]:
+                          - generic [ref=e3516]:
+                            - generic [ref=e3517]: "0.00"
+                            - progressbar [ref=e3518]
+                            - generic [ref=e3521]: "100.00"
+                        - cell "분석연계" [ref=e3522] [cursor=pointer]:
+                          - generic [ref=e3524]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e3525] [cursor=pointer]:
+                          - generic [ref=e3526]: 요구사항 정의 표준
+                        - cell "Y" [ref=e3527] [cursor=pointer]:
+                          - generic [ref=e3529]: "Y"
+                      - row "Select row 관리 REQ-000014 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 100.00 분석연계 요구사항 정의 표준 Y" [ref=e3530]:
+                        - cell "Select row" [ref=e3531]:
+                          - checkbox "Select row" [ref=e3533] [cursor=pointer]
+                        - cell "관리" [ref=e3534] [cursor=pointer]:
+                          - generic [ref=e3535]: 관리
+                        - cell "REQ-000014" [ref=e3536] [cursor=pointer]:
+                          - generic [ref=e3537]: REQ-000014
+                        - cell "테스트" [ref=e3538] [cursor=pointer]:
+                          - generic [ref=e3540]: 테스트
+                        - cell "신규(최초)" [ref=e3541] [cursor=pointer]:
+                          - generic [ref=e3543]: 신규(최초)
+                        - cell "기능" [ref=e3544] [cursor=pointer]:
+                          - generic [ref=e3546]: 기능
+                        - cell "수용" [ref=e3547] [cursor=pointer]:
+                          - generic [ref=e3549]: 수용
+                        - cell "분석" [ref=e3550] [cursor=pointer]:
+                          - generic [ref=e3552]: 분석
+                        - cell "하" [ref=e3553] [cursor=pointer]:
+                          - generic [ref=e3555]: 하
+                        - cell "하" [ref=e3556] [cursor=pointer]:
+                          - generic [ref=e3558]: 하
+                        - cell "곽민성2" [ref=e3559] [cursor=pointer]:
+                          - generic [ref=e3560]: 곽민성2
+                        - cell "지연" [ref=e3561] [cursor=pointer]:
+                          - generic [ref=e3565]: 지연
+                        - cell "미착수 (0%)" [ref=e3566] [cursor=pointer]:
+                          - generic [ref=e3567]:
+                            - img [ref=e3570]
+                            - generic [ref=e3572]: 미착수
+                            - generic [ref=e3574]: (0%)
+                        - cell [ref=e3575] [cursor=pointer]:
+                          - combobox [ref=e3579]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e3580]
+                        - cell [ref=e3582] [cursor=pointer]
+                        - cell "0.00 100.00" [ref=e3583] [cursor=pointer]:
+                          - generic [ref=e3584]:
+                            - generic [ref=e3585]: "0.00"
+                            - progressbar [ref=e3586]
+                            - generic [ref=e3589]: "100.00"
+                        - cell "분석연계" [ref=e3590] [cursor=pointer]:
+                          - generic [ref=e3592]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e3593] [cursor=pointer]:
+                          - generic [ref=e3594]: 요구사항 정의 표준
+                        - cell "Y" [ref=e3595] [cursor=pointer]:
+                          - generic [ref=e3597]: "Y"
+                      - row "Select row 관리 REQ-000013 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 100.00 분석연계 요구사항 정의 표준 Y" [ref=e3598]:
+                        - cell "Select row" [ref=e3599]:
+                          - checkbox "Select row" [ref=e3601] [cursor=pointer]
+                        - cell "관리" [ref=e3602] [cursor=pointer]:
+                          - generic [ref=e3603]: 관리
+                        - cell "REQ-000013" [ref=e3604] [cursor=pointer]:
+                          - generic [ref=e3605]: REQ-000013
+                        - cell "테스트" [ref=e3606] [cursor=pointer]:
+                          - generic [ref=e3608]: 테스트
+                        - cell "신규(최초)" [ref=e3609] [cursor=pointer]:
+                          - generic [ref=e3611]: 신규(최초)
+                        - cell "기능" [ref=e3612] [cursor=pointer]:
+                          - generic [ref=e3614]: 기능
+                        - cell "수용" [ref=e3615] [cursor=pointer]:
+                          - generic [ref=e3617]: 수용
+                        - cell "분석" [ref=e3618] [cursor=pointer]:
+                          - generic [ref=e3620]: 분석
+                        - cell "하" [ref=e3621] [cursor=pointer]:
+                          - generic [ref=e3623]: 하
+                        - cell "하" [ref=e3624] [cursor=pointer]:
+                          - generic [ref=e3626]: 하
+                        - cell "곽민성2" [ref=e3627] [cursor=pointer]:
+                          - generic [ref=e3628]: 곽민성2
+                        - cell "지연" [ref=e3629] [cursor=pointer]:
+                          - generic [ref=e3633]: 지연
+                        - cell "미착수 (0%)" [ref=e3634] [cursor=pointer]:
+                          - generic [ref=e3635]:
+                            - img [ref=e3638]
+                            - generic [ref=e3640]: 미착수
+                            - generic [ref=e3642]: (0%)
+                        - cell [ref=e3643] [cursor=pointer]:
+                          - combobox [ref=e3647]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e3648]
+                        - cell [ref=e3650] [cursor=pointer]
+                        - cell "0.00 100.00" [ref=e3651] [cursor=pointer]:
+                          - generic [ref=e3652]:
+                            - generic [ref=e3653]: "0.00"
+                            - progressbar [ref=e3654]
+                            - generic [ref=e3657]: "100.00"
+                        - cell "분석연계" [ref=e3658] [cursor=pointer]:
+                          - generic [ref=e3660]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e3661] [cursor=pointer]:
+                          - generic [ref=e3662]: 요구사항 정의 표준
+                        - cell "Y" [ref=e3663] [cursor=pointer]:
+                          - generic [ref=e3665]: "Y"
+                      - row "Select row 관리 REQ-000012 테스트 신규(최초) 기능 수용 분석 하 하 곽민성2 지연 미착수 (0%) 0.00 100.00 분석연계 요구사항 정의 표준 Y" [ref=e3666]:
+                        - cell "Select row" [ref=e3667]:
+                          - checkbox "Select row" [ref=e3669] [cursor=pointer]
+                        - cell "관리" [ref=e3670] [cursor=pointer]:
+                          - generic [ref=e3671]: 관리
+                        - cell "REQ-000012" [ref=e3672] [cursor=pointer]:
+                          - generic [ref=e3673]: REQ-000012
+                        - cell "테스트" [ref=e3674] [cursor=pointer]:
+                          - generic [ref=e3676]: 테스트
+                        - cell "신규(최초)" [ref=e3677] [cursor=pointer]:
+                          - generic [ref=e3679]: 신규(최초)
+                        - cell "기능" [ref=e3680] [cursor=pointer]:
+                          - generic [ref=e3682]: 기능
+                        - cell "수용" [ref=e3683] [cursor=pointer]:
+                          - generic [ref=e3685]: 수용
+                        - cell "분석" [ref=e3686] [cursor=pointer]:
+                          - generic [ref=e3688]: 분석
+                        - cell "하" [ref=e3689] [cursor=pointer]:
+                          - generic [ref=e3691]: 하
+                        - cell "하" [ref=e3692] [cursor=pointer]:
+                          - generic [ref=e3694]: 하
+                        - cell "곽민성2" [ref=e3695] [cursor=pointer]:
+                          - generic [ref=e3696]: 곽민성2
+                        - cell "지연" [ref=e3697] [cursor=pointer]:
+                          - generic [ref=e3701]: 지연
+                        - cell "미착수 (0%)" [ref=e3702] [cursor=pointer]:
+                          - generic [ref=e3703]:
+                            - img [ref=e3706]
+                            - generic [ref=e3708]: 미착수
+                            - generic [ref=e3710]: (0%)
+                        - cell [ref=e3711] [cursor=pointer]:
+                          - combobox [ref=e3715]:
+                            - generic: 플로를 선택하세요.
+                            - img [ref=e3716]
+                        - cell [ref=e3718] [cursor=pointer]
+                        - cell "0.00 100.00" [ref=e3719] [cursor=pointer]:
+                          - generic [ref=e3720]:
+                            - generic [ref=e3721]: "0.00"
+                            - progressbar [ref=e3722]
+                            - generic [ref=e3725]: "100.00"
+                        - cell "분석연계" [ref=e3726] [cursor=pointer]:
+                          - generic [ref=e3728]: 분석연계
+                        - cell "요구사항 정의 표준" [ref=e3729] [cursor=pointer]:
+                          - generic [ref=e3730]: 요구사항 정의 표준
+                        - cell "Y" [ref=e3731] [cursor=pointer]:
+                          - generic [ref=e3733]: "Y"
+                      - row [ref=e3734]:
+                        - cell [ref=e3735]
+              - generic [ref=e2248]:
+                - generic [ref=e2249]:
+                  - generic [ref=e2250]: "표시할 행 수 :"
+                  - combobox "표시할 행 수 :" [ref=e2251] [cursor=pointer]:
+                    - generic: "100"
+                    - img [ref=e2252]
+                - navigation "pagination" [ref=e2254]:
+                  - list [ref=e2255]:
+                    - listitem [ref=e2256]:
+                      - button [disabled] [ref=e2257]:
+                        - img [ref=e2258]
+                    - listitem [ref=e2260]:
+                      - button "1" [disabled] [ref=e2261]
+                    - listitem [ref=e2262]:
+                      - button [disabled] [ref=e2263]:
+                        - img [ref=e2264]
+  - region "Notifications (F8)":
+    - list:
+      - status [ref=e3739]:
+        - generic [ref=e3741]:
+          - img [ref=e3742]
+          - generic [ref=e3746]: "\"테스트\" 를 신규 등록했습니다."
+        - button [ref=e3747] [cursor=pointer]:
+          - img [ref=e3748]
+  - alert [ref=e136]
+  - generic [ref=e898]: 2025.05.04

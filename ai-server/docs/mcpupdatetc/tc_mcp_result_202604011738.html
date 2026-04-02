@@ -1,0 +1,20 @@
+<style>
+* { box-sizing: border-box; }
+.wrap { padding: 16px 0; font-size: 14px; color: var(--color-text-primary); }
+.run-meta { font-size: 12px; color: var(--color-text-secondary); margin-bottom: 16px; padding: 8px 12px; background: var(--color-background-secondary); border-radius: 6px; }
+.tc-table { width: 100%; border-collapse: collapse; border: 1px solid var(--color-border-tertiary); border-radius: 8px; overflow: hidden; }
+.tc-table th { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); padding: 8px 14px; text-align: left; border-bottom: 1px solid var(--color-border-tertiary); background: var(--color-background-secondary); }
+.tc-table td { font-size: 12px; padding: 9px 14px; border-bottom: 1px solid var(--color-border-tertiary); vertical-align: middle; }
+.tc-table tr:last-child td { border-bottom: none; }
+.tc-table tr:hover td { background: var(--color-background-secondary); }
+.rs-ok   { color: #059669; font-weight: 600; }
+.rs-fail { color: #dc2626; font-weight: 600; }
+.rs-skip { color: #d97706; font-weight: 600; }
+.rs-none { color: #9ca3af; }
+.tool-tag { display: inline-block; font-size: 10px; background: var(--color-background-tertiary); border: 1px solid var(--color-border-tertiary); border-radius: 4px; padding: 1px 5px; margin: 1px 2px 1px 0; font-family: var(--font-mono); }
+.ai-tag  { display: inline-block; font-size: 10px; background: #fef3c7; color: #92400e; border-radius: 99px; padding: 1px 7px; font-weight: 600; }
+.mcp-tag { display: inline-block; font-size: 10px; background: #e0f2fe; color: #0369a1; border-radius: 99px; padding: 1px 7px; }
+</style>
+<div class="wrap">
+<div class="run-meta">실행 시각: 2026-04-01 17:38</div><table class="tc-table"><tr><th style="width:40px">#</th><th style="width:160px">구간</th><th>설명</th><th style="width:90px">실행 결과</th><th style="width:200px">사용 도구</th><th style="width:110px">실행 방식</th></tr><tr><td>1</td><td>로그인</td><td>아이디·비밀번호 입력 후 로그인 버튼 클릭</td><td><span class="rs-skip">⏭ 스킵</span></td><td>—</td><td><span class="mcp-tag">Playwright MCP</span></td></tr><tr><td>2</td><td>대시보드 진입</td><td>로그인 후 대시보드로 이동 및 데이터 로딩</td><td><span class="rs-ok">✅ 성공</span></td><td><span class="tool-tag">browser_navigate</span></td><td><span class="mcp-tag">Playwright MCP</span></td></tr><tr><td>3</td><td>요구사항 정의 페이지 진입</td><td>분석-요구사항 정의 메뉴 클릭 후 해당 페이지 이동</td><td><span class="rs-ok">✅ 성공</span></td><td><span class="tool-tag">browser_click</span></td><td><span class="mcp-tag">Playwright MCP</span></td></tr><tr><td>4</td><td>엑셀 다운로드</td><td>요구사항 정의 목록에서 엑셀 다운로드 버튼 클릭</td><td><span class="rs-ok">✅ 성공</span></td><td>—</td><td><span class="mcp-tag">Playwright MCP</span></td></tr><tr><td>5</td><td>요구사항 삭제</td><td>요구사항 항목 선택 후 삭제 버튼 클릭 및 확인</td><td><span class="rs-fail">❌ 실패</span></td><td><span class="tool-tag">browser_click</span></td><td><span class="ai-tag">AI 개입</span></td></tr><tr><td>6</td><td>요구사항 추가</td><td>추가하기 클릭, 정보 입력 후 저장</td><td><span class="rs-ok">✅ 성공</span></td><td><span class="tool-tag">browser_click</span><span class="tool-tag">browser_type</span></td><td><span class="mcp-tag">Playwright MCP</span></td></tr></table>
+</div>

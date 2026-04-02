@@ -1,0 +1,1293 @@
+- generic:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - img
+          - button:
+            - img
+        - generic:
+          - generic:
+            - generic:
+              - combobox:
+                - generic: PIMS-BOX-0003
+                - img
+        - generic:
+          - generic:
+            - navigation:
+              - link:
+                - /url: /ko
+                - generic:
+                  - img
+                  - generic: 대시보드
+              - button:
+                - generic:
+                  - img
+                  - text: 내 작업
+              - button:
+                - generic:
+                  - img
+                  - text: 일정 관리
+              - button:
+                - generic:
+                  - img
+                  - text: 공정상세 관리
+              - button:
+                - generic:
+                  - img
+                  - text: 분석
+              - link:
+                - /url: /ko/process-management/analyze/41715
+                - generic:
+                  - img
+                  - generic: 요구사항 정의
+              - button:
+                - generic:
+                  - img
+                  - text: 설계
+              - button:
+                - generic:
+                  - img
+                  - text: 개발
+              - button:
+                - generic:
+                  - img
+                  - text: 테스트
+              - button:
+                - generic:
+                  - img
+                  - text: 품질 관리
+              - link:
+                - /url: ""
+                - generic:
+                  - img
+                  - generic: 생산성 관리
+              - button:
+                - generic:
+                  - img
+                  - text: 위험 관리
+              - button:
+                - generic:
+                  - img
+                  - text: 의사소통 관리
+              - button:
+                - generic:
+                  - img
+                  - text: 프로젝트 관리
+              - button:
+                - generic:
+                  - img
+                  - text: 사용자 관리
+              - button:
+                - generic:
+                  - img
+                  - text: 시스템 관리
+      - generic:
+        - generic:
+          - button:
+            - img
+            - generic:
+              - generic: AI 작업실
+              - generic: 더 똑똑하게! 저와 함께 작업해요!
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic: 남은 프로젝트 일수
+                - generic: D-275
+              - img
+              - generic:
+                - img
+            - generic:
+              - generic:
+                - progressbar
+                - progressbar
+                - progressbar
+                - progressbar
+              - generic:
+                - generic: 분석
+                - generic: 개발
+                - generic: 테스트
+                - generic: 설계
+    - separator
+    - generic:
+      - banner:
+        - generic:
+          - generic:
+            - generic: 곽민성2
+            - generic:
+              - generic: PM
+            - generic:
+              - generic: PMO
+            - generic:
+              - generic: PL
+            - generic:
+              - generic: 멤버
+            - generic:
+              - generic: 현장관리
+            - generic:
+              - generic: DAVIS 프로젝트 관리자
+          - button:
+            - img
+          - button:
+            - img
+          - button:
+            - img
+      - generic:
+        - generic:
+          - generic:
+            - main:
+              - generic:
+                - generic:
+                  - heading [level=3]: 요구사항 정의
+                  - generic:
+                    - paragraph: 요구사항을 정의 하는 화면입니다.
+                - generic:
+                  - button:
+                    - img
+                    - text: 워크플로 보기
+                  - button:
+                    - img
+                    - text: 페이지 복제
+                  - button:
+                    - img
+                    - text: 페이지 설정
+              - generic:
+                - tablist:
+                  - tab [selected]:
+                    - img
+                    - text: 조회
+                  - tab:
+                    - img
+                    - text: 현황 차트
+                - tabpanel:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - button:
+                                  - generic: 관리
+                                  - img
+                                - button:
+                                  - img
+                                  - text: 필터
+                                - generic:
+                                  - generic:
+                                    - textbox:
+                                      - /placeholder: ID, 요구사항명, 대분류
+                                    - img
+                                - generic:
+                                  - button:
+                                    - img
+                              - generic:
+                                - button [active]:
+                                  - img
+                                  - text: 추가하기
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - button [disabled]:
+                                    - img
+                                    - text: 저장
+                                  - button [disabled]:
+                                    - img
+                                    - text: 실적초기화
+                                  - button:
+                                    - img
+                                    - text: 전체 삭제
+                                  - button [disabled]:
+                                    - img
+                                    - text: 삭제
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: 전체
+                            - generic: "13"
+                          - generic:
+                            - button:
+                              - img
+                            - button:
+                              - img
+                            - button:
+                              - img
+                            - button:
+                              - img
+                            - button [disabled]:
+                              - img
+                        - generic:
+                          - table:
+                            - rowgroup:
+                              - row:
+                                - columnheader:
+                                  - generic:
+                                    - generic:
+                                      - checkbox
+                                - columnheader:
+                                  - generic:
+                                    - text: 서브프로젝트
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: ID
+                                    - button:
+                                      - img
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 요구사항명
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 등록유형
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 요구사항 유형
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 진행상태
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 도출단계
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 난이도
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 중요도
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 담당자
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 작업상태
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 현재 단계
+                                    - img
+                                - columnheader:
+                                  - generic: 수행
+                                - columnheader:
+                                  - generic:
+                                    - text: 승인 상태
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 진척률
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 일정연계
+                                    - img
+                                - columnheader:
+                                  - generic:
+                                    - text: 워크플로
+                                    - img
+                            - rowgroup:
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000021
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "33.33"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000020
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "33.33"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000019
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "33.33"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000018
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "33.33"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000017
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "33.33"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000016
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "100.00"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000015
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "100.00"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000014
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "100.00"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000013
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "100.00"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000012
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "100.00"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000011
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "100.00"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000010
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 중
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "100.00"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                              - row:
+                                - cell:
+                                  - generic:
+                                    - checkbox
+                                - cell:
+                                  - generic: 관리
+                                - cell:
+                                  - generic: REQ-000009
+                                - cell:
+                                  - generic:
+                                    - generic: 테스트
+                                - cell:
+                                  - generic:
+                                    - generic: 신규(최초)
+                                - cell:
+                                  - generic:
+                                    - generic: 기능
+                                - cell:
+                                  - generic:
+                                    - generic: 수용
+                                - cell:
+                                  - generic:
+                                    - generic: 분석
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic:
+                                    - generic: 하
+                                - cell:
+                                  - generic: 곽민성2
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic: 지연
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                    - generic: 미착수
+                                    - generic:
+                                      - generic: (0%)
+                                - cell:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - combobox:
+                                          - generic: 플로를 선택하세요.
+                                          - img
+                                - cell
+                                - cell:
+                                  - generic:
+                                    - generic: "0.00"
+                                    - progressbar
+                                    - generic: "100.00"
+                                - cell:
+                                  - generic:
+                                    - generic: 분석연계
+                                - cell:
+                                  - generic: 요구사항 정의 표준
+                    - generic:
+                      - generic:
+                        - generic: "표시할 행 수 :"
+                        - combobox:
+                          - generic: "100"
+                          - img
+                      - navigation:
+                        - list:
+                          - listitem:
+                            - button [disabled]:
+                              - img
+                          - listitem:
+                            - button [disabled]: "1"
+                          - listitem:
+                            - button [disabled]:
+                              - img
+  - list
+  - alert
+  - generic: 2025.05.04
+  - dialog "요구사항 정의 등록" [ref=e2047]:
+    - heading "요구사항 정의 등록" [level=2] [ref=e2049]
+    - generic [ref=e2051]:
+      - generic [ref=e2052]:
+        - generic [ref=e2054]:
+          - generic [ref=e2055]:
+            - button "요구사항명" [ref=e2056] [cursor=pointer]:
+              - generic [ref=e2057]: 요구사항명
+            - button [ref=e2060]:
+              - img [ref=e2061]
+          - textbox "요구사항명을 입력해주세요" [ref=e2065]
+        - generic [ref=e2067]:
+          - button "서브프로젝트" [ref=e2069] [cursor=pointer]:
+            - generic [ref=e2070]: 서브프로젝트
+          - combobox [ref=e2074] [cursor=pointer]:
+            - generic [ref=e2075]:
+              - generic: 관리
+            - img [ref=e2076]
+        - generic [ref=e2079]:
+          - button "대분류" [ref=e2081] [cursor=pointer]:
+            - generic [ref=e2082]: 대분류
+          - textbox "대분류를 입력해주세요" [ref=e2084]
+        - generic [ref=e2086]:
+          - button "중분류" [ref=e2088] [cursor=pointer]:
+            - generic [ref=e2089]: 중분류
+          - textbox "중분류를 입력해주세요" [ref=e2091]
+        - generic [ref=e2093]:
+          - button "소분류" [ref=e2095] [cursor=pointer]:
+            - generic [ref=e2096]: 소분류
+          - textbox "소분류를 입력해주세요" [ref=e2098]
+        - generic [ref=e2100]:
+          - button "ID" [ref=e2102] [cursor=pointer]:
+            - generic [ref=e2103]: ID
+          - textbox "ID을(를) 입력해주세요" [ref=e2106]: REQ-(자동채번)
+        - generic [ref=e2108]:
+          - button "등록유형" [ref=e2110] [cursor=pointer]:
+            - generic [ref=e2111]: 등록유형
+          - generic [ref=e2113]:
+            - combobox "프로젝트를 선택하세요" [ref=e2114] [cursor=pointer]:
+              - generic [ref=e2115]: 신규(최초)
+              - img [ref=e2116]
+            - img [ref=e2119] [cursor=pointer]
+        - generic [ref=e2122]:
+          - button "요구사항 유형" [ref=e2124] [cursor=pointer]:
+            - generic [ref=e2125]: 요구사항 유형
+          - generic [ref=e2127]:
+            - combobox "프로젝트를 선택하세요" [ref=e2128] [cursor=pointer]:
+              - generic [ref=e2129]: 기능
+              - img [ref=e2130]
+            - img [ref=e2133] [cursor=pointer]
+        - generic [ref=e2136]:
+          - button "진행상태" [ref=e2138] [cursor=pointer]:
+            - generic [ref=e2139]: 진행상태
+          - generic [ref=e2141]:
+            - combobox "프로젝트를 선택하세요" [ref=e2142] [cursor=pointer]:
+              - generic [ref=e2143]: 수용
+              - img [ref=e2144]
+            - img [ref=e2147] [cursor=pointer]
+        - generic [ref=e2150]:
+          - button "일정연계" [ref=e2152] [cursor=pointer]:
+            - generic [ref=e2153]: 일정연계
+          - generic [ref=e2155]:
+            - combobox "프로젝트를 선택하세요" [ref=e2156] [cursor=pointer]:
+              - generic [ref=e2157]: 분석연계
+              - img [ref=e2158]
+            - img [ref=e2161] [cursor=pointer]
+        - generic [ref=e2164]:
+          - button "도출단계" [ref=e2166] [cursor=pointer]:
+            - generic [ref=e2167]: 도출단계
+          - generic [ref=e2169]:
+            - combobox "프로젝트를 선택하세요" [ref=e2170] [cursor=pointer]:
+              - generic [ref=e2171]: 분석
+              - img [ref=e2172]
+            - img [ref=e2175] [cursor=pointer]
+        - generic [ref=e2178]:
+          - button "난이도" [ref=e2180] [cursor=pointer]:
+            - generic [ref=e2181]: 난이도
+          - combobox "프로젝트를 선택하세요" [ref=e2185] [cursor=pointer]:
+            - generic [ref=e2186]: 하
+            - img [ref=e2187]
+        - generic [ref=e2190]:
+          - button "중요도" [ref=e2192] [cursor=pointer]:
+            - generic [ref=e2193]: 중요도
+          - generic [ref=e2195]:
+            - button "상" [ref=e2196] [cursor=pointer]
+            - button "중" [ref=e2197] [cursor=pointer]
+            - button "하" [ref=e2198] [cursor=pointer]
+        - generic [ref=e2200]:
+          - button "출처" [ref=e2202] [cursor=pointer]:
+            - generic [ref=e2203]: 출처
+          - textbox "출처를 입력해주세요" [ref=e2205]
+        - generic [ref=e2207]:
+          - button "워크플로" [ref=e2209] [cursor=pointer]:
+            - generic [ref=e2210]: 워크플로
+          - combobox [ref=e2214] [cursor=pointer]:
+            - generic [ref=e2215]:
+              - generic: 요구사항 정의 표준
+            - img [ref=e2216]
+        - generic [ref=e2219]:
+          - button "요청자" [ref=e2221] [cursor=pointer]:
+            - generic [ref=e2222]: 요청자
+          - textbox "요청자를 입력해주세요" [ref=e2224]
+        - generic [ref=e2226]:
+          - button "요청부서" [ref=e2228] [cursor=pointer]:
+            - generic [ref=e2229]: 요청부서
+          - textbox "요청부서를 입력해주세요" [ref=e2231]
+      - generic [ref=e2232]:
+        - generic [ref=e2234]:
+          - button "설명" [ref=e2236] [cursor=pointer]:
+            - generic [ref=e2237]: 설명
+          - textbox "설명을 입력해주세요" [ref=e2239]
+        - generic [ref=e2241]:
+          - button "첨부파일" [ref=e2243] [cursor=pointer]:
+            - generic [ref=e2244]: 첨부파일
+          - generic [ref=e2246]:
+            - generic [ref=e2247]:
+              - paragraph [ref=e2250] [cursor=pointer]:
+                - emphasis [ref=e2251]:
+                  - img [ref=e2252]
+                  - text: 파일 탐색기
+                - text: 또는 드래그 앤 드롭 (파일당 50MB / 최대 200MB)
+              - generic [ref=e2255]: ctrl + v 로 클립보드 붙여넣기
+            - textbox "파일 탐색기 또는 드래그 앤 드롭 (파일당 50MB / 최대 200MB) ctrl + v 로 클립보드 붙여넣기"
+      - generic [ref=e2256]:
+        - generic [ref=e2259]:
+          - button "담당자" [ref=e2261] [cursor=pointer]:
+            - generic [ref=e2262]: 담당자
+          - generic [ref=e2264]:
+            - combobox "프로젝트를 선택하세요" [ref=e2265] [cursor=pointer]:
+              - generic [ref=e2266]: 곽민성2
+              - img [ref=e2267]
+            - img [ref=e2270] [cursor=pointer]
+        - generic [ref=e2273]:
+          - generic [ref=e2276]:
+            - button "계획 시작일" [ref=e2278] [cursor=pointer]:
+              - generic [ref=e2279]: 계획 시작일
+            - generic [ref=e2281]:
+              - button "2026.03.31" [ref=e2282] [cursor=pointer]:
+                - generic [ref=e2283]: 2026.03.31
+                - img [ref=e2284]
+              - img [ref=e2287] [cursor=pointer]
+          - generic [ref=e2291]:
+            - button "계획 완료일" [ref=e2293] [cursor=pointer]:
+              - generic [ref=e2294]: 계획 완료일
+            - generic [ref=e2296]:
+              - button "2026.04.07" [ref=e2297] [cursor=pointer]:
+                - generic [ref=e2298]: 2026.04.07
+                - img [ref=e2299]
+              - img [ref=e2302] [cursor=pointer]
+        - generic [ref=e2305]:
+          - generic [ref=e2308]:
+            - button "실제 시작일" [ref=e2310] [cursor=pointer]:
+              - generic [ref=e2311]: 실제 시작일
+            - button "실제 시작일을 입력해주세요" [ref=e2314] [cursor=pointer]:
+              - generic [ref=e2315]: 실제 시작일을 입력해주세요
+              - img [ref=e2316]
+          - generic [ref=e2320]:
+            - button "실제 완료일" [ref=e2322] [cursor=pointer]:
+              - generic [ref=e2323]: 실제 완료일
+            - button "실제 완료일을 입력해주세요" [ref=e2326] [cursor=pointer]:
+              - generic [ref=e2327]: 실제 완료일을 입력해주세요
+              - img [ref=e2328]
+        - generic [ref=e2332]:
+          - button "작업 설명" [ref=e2334] [cursor=pointer]:
+            - generic [ref=e2335]: 작업 설명
+          - textbox "작업 설명을 입력해주세요" [ref=e2337]
+        - generic [ref=e2340]:
+          - button "첨부파일" [ref=e2342] [cursor=pointer]:
+            - generic [ref=e2343]: 첨부파일
+          - generic [ref=e2345]:
+            - generic [ref=e2346]:
+              - paragraph [ref=e2349] [cursor=pointer]:
+                - emphasis [ref=e2350]:
+                  - img [ref=e2351]
+                  - text: 파일 탐색기
+                - text: 또는 드래그 앤 드롭 (최대 50MB)
+              - generic [ref=e2354]: ctrl + v 로 클립보드 붙여넣기
+            - textbox "파일 탐색기 또는 드래그 앤 드롭 (최대 50MB) ctrl + v 로 클립보드 붙여넣기"
+    - generic [ref=e2355]:
+      - button "닫기" [ref=e2356] [cursor=pointer]
+      - button "저장하기" [ref=e2357] [cursor=pointer]
+    - button "Close" [ref=e2358] [cursor=pointer]:
+      - img [ref=e2359]
+      - generic [ref=e2362]: Close

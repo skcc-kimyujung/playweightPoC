@@ -1,0 +1,140 @@
+
+<style>
+* { box-sizing: border-box; }
+.wrap { padding: 16px 0; font-size: 14px; color: var(--color-text-primary); }
+.section { margin-bottom: 20px; border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); overflow: hidden; }
+.sec-header { display: flex; align-items: center; gap: 10px; padding: 12px 16px; background: var(--color-background-secondary); cursor: pointer; user-select: none; }
+.sec-header:hover { background: var(--color-background-tertiary); }
+.sec-badge { font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: 99px; }
+.badge-purple { background: #EEEDFE; color: #3C3489; }
+.badge-teal   { background: #E1F5EE; color: #085041; }
+.badge-amber  { background: #FAEEDA; color: #633806; }
+.badge-coral  { background: #FAECE7; color: #712B13; }
+.badge-blue   { background: #E6F1FB; color: #0C447C; }
+@media (prefers-color-scheme: dark) {
+  .badge-purple { background: #26215C; color: #CECBF6; }
+  .badge-teal   { background: #04342C; color: #9FE1CB; }
+  .badge-amber  { background: #412402; color: #FAC775; }
+  .badge-coral  { background: #4A1B0C; color: #F5C4B3; }
+  .badge-blue   { background: #042C53; color: #B5D4F4; }
+}
+.sec-title { font-weight: 500; font-size: 14px; flex: 1; }
+.arrow { transition: transform .2s; font-size: 12px; color: var(--color-text-secondary); }
+.arrow.open { transform: rotate(90deg); }
+.tc-table { width: 100%; border-collapse: collapse; }
+.tc-table th { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); padding: 8px 14px; text-align: left; border-bottom: 1px solid var(--color-border-tertiary); background: var(--color-background-secondary); }
+.tc-table td { font-size: 12px; padding: 9px 14px; border-bottom: 1px solid var(--color-border-tertiary); vertical-align: top; line-height: 1.5; }
+.tc-table tr:last-child td { border-bottom: none; }
+.tc-table tr:hover td { background: var(--color-background-secondary); }
+.tc-id { color: var(--color-text-secondary); font-family: var(--font-mono); font-size: 11px; }
+.body-content { display: none; }
+.body-content.open { display: block; }
+</style>
+<div class="wrap">
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-purple">기능</span>
+    <span class="sec-title">TC-01 · 목록 조회</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th></tr>
+    <tr><td class="tc-id">TC-01-01</td><td>전체 목록 로딩</td><td>페이지 진입 시</td><td>전체 N건 표시, 컬럼(서브프로젝트·ID·요구사항명·등록유형·요구사항유형·진행상태·도출단계·난이도·중요도·담당자·작업상태·현재단계) 정상 렌더링</td></tr>
+    <tr><td class="tc-id">TC-01-02</td><td>페이지당 행 수 변경</td><td>하단 "표시할 행 수" → 10 / 50 / 100 선택</td><td>선택한 행 수만큼 목록 재표시, 페이지네이션 갱신</td></tr>
+    <tr><td class="tc-id">TC-01-03</td><td>페이지네이션 이동</td><td>2페이지 이상 데이터 존재 시 우측 화살표 클릭</td><td>다음 페이지 데이터 로드, 현재 페이지 번호 갱신</td></tr>
+    <tr><td class="tc-id">TC-01-04</td><td>데이터 없음 상태</td><td>필터 적용 후 결과 0건</td><td>빈 테이블 or "데이터 없음" 메시지 표시</td></tr>
+    <tr><td class="tc-id">TC-01-05</td><td>컬럼 정렬</td><td>ID 컬럼 헤더 클릭 (↑↓ 아이콘 존재)</td><td>오름차순/내림차순 토글, 정렬 인디케이터 변경</td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-teal">기능</span>
+    <span class="sec-title">TC-02 · 검색 및 필터</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th></tr>
+    <tr><td class="tc-id">TC-02-01</td><td>ID 검색</td><td>검색창에 "REQ-000012" 입력</td><td>해당 ID 행만 표시</td></tr>
+    <tr><td class="tc-id">TC-02-02</td><td>요구사항명 검색</td><td>검색창에 "테스트" 입력</td><td>요구사항명에 "테스트" 포함 행 필터링</td></tr>
+    <tr><td class="tc-id">TC-02-03</td><td>대분류 검색</td><td>검색창에 대분류 키워드 입력</td><td>대분류 일치 행 필터링</td></tr>
+    <tr><td class="tc-id">TC-02-04</td><td>검색 결과 없음</td><td>검색창에 "XXXXXXXX" 입력</td><td>빈 목록 표시, 전체 건수 0</td></tr>
+    <tr><td class="tc-id">TC-02-05</td><td>새로고침 버튼</td><td>검색어 입력 후 새로고침(↺) 클릭</td><td>검색어 초기화, 전체 목록 복원</td></tr>
+    <tr><td class="tc-id">TC-02-06</td><td>서브프로젝트 드롭다운 필터</td><td>"관리" 외 다른 서브프로젝트 선택</td><td>선택한 서브프로젝트 데이터만 표시</td></tr>
+    <tr><td class="tc-id">TC-02-07</td><td>필터 다중 조건</td><td>진행상태="수용", 난이도="하" 동시 선택</td><td>두 조건 AND 적용 목록 표시</td></tr>
+    <tr><td class="tc-id">TC-02-08</td><td>특수문자 검색</td><td>검색창에 "' OR 1=1 --" 입력</td><td>SQL Injection 방지, 정상 빈 결과 반환</td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-amber">기능</span>
+    <span class="sec-title">TC-03 · 요구사항 추가</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th></tr>
+    <tr><td class="tc-id">TC-03-01</td><td>추가 버튼 노출</td><td>목록 화면 접근</td><td>"+ 추가하기" 버튼 우측 상단 표시</td></tr>
+    <tr><td class="tc-id">TC-03-02</td><td>필수 필드 저장</td><td>요구사항명·서브프로젝트·등록유형 등 필수값 입력 후 저장</td><td>신규 REQ ID 자동 채번, 목록에 행 추가</td></tr>
+    <tr><td class="tc-id">TC-03-03</td><td>필수 필드 누락</td><td>요구사항명 미입력 후 저장 시도</td><td>유효성 오류 메시지 표시, 저장 차단</td></tr>
+    <tr><td class="tc-id">TC-03-04</td><td>REQ ID 자동 채번 규칙</td><td>마지막 ID가 REQ-000016인 상태에서 추가</td><td>REQ-000017 채번</td></tr>
+    <tr><td class="tc-id">TC-03-05</td><td>요구사항명 최대 길이</td><td>255자 초과 문자열 입력</td><td>입력 제한 or 저장 시 오류 처리</td></tr>
+    <tr><td class="tc-id">TC-03-06</td><td>취소/닫기</td><td>추가 폼 열고 취소 클릭</td><td>목록 변경 없이 폼 닫힘</td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-coral">기능</span>
+    <span class="sec-title">TC-04 · 삭제</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th></tr>
+    <tr><td class="tc-id">TC-04-01</td><td>단건 삭제</td><td>행 체크 → 삭제 버튼 클릭</td><td>확인 다이얼로그 후 해당 행 삭제, 전체 건수 감소</td></tr>
+    <tr><td class="tc-id">TC-04-02</td><td>전체 삭제</td><td>"전체 삭제" 버튼 클릭</td><td>확인 다이얼로그 표시 후 전체 행 삭제</td></tr>
+    <tr><td class="tc-id">TC-04-03</td><td>삭제 취소</td><td>삭제 다이얼로그 → "취소" 클릭</td><td>데이터 변경 없이 다이얼로그 닫힘</td></tr>
+    <tr><td class="tc-id">TC-04-04</td><td>미선택 상태에서 삭제 버튼</td><td>체크박스 선택 없이 삭제 버튼 클릭</td><td>버튼 비활성화 or 안내 메시지</td></tr>
+    <tr><td class="tc-id">TC-04-05</td><td>다중 선택 삭제</td><td>3건 체크 후 삭제</td><td>선택한 3건만 삭제, 나머지 유지</td></tr>
+    <tr><td class="tc-id">TC-04-06</td><td>실적 초기화 후 삭제</td><td>"실적초기화" 버튼 클릭 후 삭제 수행</td><td>실적 초기화 적용 확인 후 정상 삭제</td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-blue">비기능</span>
+    <span class="sec-title">TC-05 · 탭·뷰 전환 및 내보내기</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th></tr>
+    <tr><td class="tc-id">TC-05-01</td><td>조회 ↔ 현황 차트 탭 전환</td><td>"현황 차트" 탭 클릭</td><td>차트 뷰로 전환, 탭 underline 이동</td></tr>
+    <tr><td class="tc-id">TC-05-02</td><td>워크플로 보기</td><td>우측 상단 "워크플로 보기" 클릭</td><td>워크플로 화면 전환 or 모달 표시</td></tr>
+    <tr><td class="tc-id">TC-05-03</td><td>Excel 내보내기</td><td>목록 우측 Excel 아이콘 클릭</td><td>현재 목록 데이터 xlsx 다운로드</td></tr>
+    <tr><td class="tc-id">TC-05-04</td><td>필터 적용 상태 내보내기</td><td>진행상태 "수용" 필터 후 내보내기</td><td>필터된 데이터만 xlsx 포함</td></tr>
+    <tr><td class="tc-id">TC-05-05</td><td>페이지 복제</td><td>"페이지 복제" 버튼 클릭</td><td>현재 페이지 설정 복제된 새 페이지 생성</td></tr>
+    <tr><td class="tc-id">TC-05-06</td><td>컬럼 표시/숨김</td><td>목록 우측 컬럼 설정 아이콘 클릭</td><td>컬럼 토글 UI 표시, 숨긴 컬럼 목록에서 제거</td></tr>
+  </table>
+  </div>
+</div>
+
+</div>
+<script>
+function toggle(header) {
+  const body = header.nextElementSibling;
+  const arrow = header.querySelector('.arrow');
+  const isOpen = body.classList.contains('open');
+  body.classList.toggle('open', !isOpen);
+  arrow.classList.toggle('open', !isOpen);
+}
+</script>

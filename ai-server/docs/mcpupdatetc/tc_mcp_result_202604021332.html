@@ -1,0 +1,194 @@
+<style>
+* { box-sizing: border-box; }
+.wrap { padding: 16px 0; font-size: 14px; color: var(--color-text-primary); }
+.section { margin-bottom: 20px; border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); overflow: hidden; }
+.sec-header { display: flex; align-items: center; gap: 10px; padding: 12px 16px; background: var(--color-background-secondary); cursor: pointer; user-select: none; }
+.sec-header:hover { background: var(--color-background-tertiary); }
+.sec-badge { font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: 99px; }
+.badge-purple { background: #EEEDFE; color: #3C3489; }
+.badge-teal   { background: #E1F5EE; color: #085041; }
+.badge-amber  { background: #FAEEDA; color: #633806; }
+.badge-coral  { background: #FAECE7; color: #712B13; }
+.badge-blue   { background: #E6F1FB; color: #0C447C; }
+@media (prefers-color-scheme: dark) {
+  .badge-purple { background: #26215C; color: #CECBF6; }
+  .badge-teal   { background: #04342C; color: #9FE1CB; }
+  .badge-amber  { background: #412402; color: #FAC775; }
+  .badge-coral  { background: #4A1B0C; color: #F5C4B3; }
+  .badge-blue   { background: #042C53; color: #B5D4F4; }
+}
+.sec-title { font-weight: 500; font-size: 14px; flex: 1; }
+.arrow { transition: transform .2s; font-size: 12px; color: var(--color-text-secondary); }
+.arrow.open { transform: rotate(90deg); }
+.tc-table { width: 100%; border-collapse: collapse; }
+.tc-table th { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); padding: 8px 14px; text-align: left; border-bottom: 1px solid var(--color-border-tertiary); background: var(--color-background-secondary); }
+.tc-table td { font-size: 12px; padding: 9px 14px; border-bottom: 1px solid var(--color-border-tertiary); vertical-align: top; line-height: 1.5; }
+.tc-table tr:last-child td { border-bottom: none; }
+.tc-table tr:hover td { background: var(--color-background-secondary); }
+.tc-id { color: var(--color-text-secondary); font-family: var(--font-mono); font-size: 11px; }
+.body-content { display: none; }
+.body-content.open { display: block; }
+.cov-covered { background: #d1fae5; color: #065f46; border-radius: 99px; padding: 1px 6px; font-size: 10px; white-space: nowrap; }
+.cov-partial  { background: #fef3c7; color: #92400e; border-radius: 99px; padding: 1px 6px; font-size: 10px; white-space: nowrap; }
+.cov-not      { background: #f3f4f6; color: #6b7280; border-radius: 99px; padding: 1px 6px; font-size: 10px; white-space: nowrap; }
+.ct-keep   { color: #6b7280; font-size: 10px; }
+.ct-revise { color: #2563eb; font-size: 10px; font-weight: 600; }
+.ct-add    { color: #059669; font-size: 10px; font-weight: 600; }
+.ct-remove { color: #dc2626; font-size: 10px; font-weight: 600; }
+
+.rs-ok   { color: #059669; font-weight: 600; font-size: 11px; }
+.rs-fail { color: #dc2626; font-weight: 600; font-size: 11px; }
+.rs-skip { color: #d97706; font-weight: 600; font-size: 11px; }
+.rs-none { color: #9ca3af; font-size: 11px; }
+.tool-tag { display: inline-block; font-size: 10px; background: var(--color-background-tertiary); border: 1px solid var(--color-border-tertiary); border-radius: 4px; padding: 1px 5px; margin: 1px 2px 1px 0; font-family: var(--font-mono); }
+.ai-tag  { display: inline-block; font-size: 10px; background: #fef3c7; color: #92400e; border-radius: 99px; padding: 1px 7px; font-weight: 600; }
+.mcp-tag { display: inline-block; font-size: 10px; background: #e0f2fe; color: #0369a1; border-radius: 99px; padding: 1px 7px; }
+.run-meta { font-size: 12px; color: var(--color-text-secondary); margin-bottom: 16px; padding: 8px 12px; background: var(--color-background-secondary); border-radius: 6px; }
+</style>
+<div class="wrap">
+<div class="run-meta">실행 시각: 2026-04-02 13:32</div>
+
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-teal">기능</span>
+    <span class="sec-title">TC-00 · 로그인</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th><th style="width:80px">실행 결과</th><th style="width:170px">사용 도구</th><th style="width:100px">실행 방식</th></tr>
+    <tr><td class="tc-id">TC-00-01</td><td>정상 로그인</td><td>올바른 아이디와 비밀번호 입력 후 로그인 버튼 클릭</td><td>대시보드(홈)로 이동하고 로그인 세션이 생성된다</td><td class="ct-add">add mapping</td><td><span class="rs-skip">⏭ 스킵</span></td><td>—</td><td><span class="mcp-tag">Playwright MCP</span></td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-purple">기능</span>
+    <span class="sec-title">TC-01 · 목록 조회</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th><th style="width:80px">실행 결과</th><th style="width:170px">사용 도구</th><th style="width:100px">실행 방식</th></tr>
+    <tr><td class="tc-id">TC-01-01</td><td>전체 목록 조회</td><td>사용자가 '요구사항 정의' 탭 클릭 시</td><td>전체 요구사항 목록이 정상적으로 조회되고 각 컬럼 값이 올바르게 표시된다</td><td class="ct-keep">mapping</td><td><span class="rs-ok">✅ 성공</span></td><td><span class="tool-tag">browser_click</span></td><td><span class="mcp-tag">Playwright MCP</span></td></tr>
+    <tr><td class="tc-id">TC-01-04</td><td>요구사항 정의 탭 클릭</td><td>요구사항 정의 탭/메뉴 클릭</td><td>'요구사항 정의' 목록 페이지로 화면 이동</td><td class="ct-add">add mapping</td><td><span class="rs-ok">✅ 성공</span></td><td><span class="tool-tag">browser_click</span></td><td><span class="mcp-tag">Playwright MCP</span></td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-teal">기능</span>
+    <span class="sec-title">TC-02 · 검색 및 필터</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th><th style="width:80px">실행 결과</th><th style="width:170px">사용 도구</th><th style="width:100px">실행 방식</th></tr>
+
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-amber">기능</span>
+    <span class="sec-title">TC-03 · 요구사항 등록</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th><th style="width:80px">실행 결과</th><th style="width:170px">사용 도구</th><th style="width:100px">실행 방식</th></tr>
+    <tr><td class="tc-id">TC-03-01</td><td>등록 화면 진입</td><td>사용자가 '+추가하기' 버튼 클릭</td><td>요구사항 등록 화면 또는 입력 폼이 표시된다</td><td class="ct-keep">mapping</td><td><span class="rs-ok">✅ 성공</span></td><td><span class="tool-tag">browser_type</span><span class="tool-tag">browser_click</span></td><td><span class="mcp-tag">Playwright MCP</span></td></tr>
+    <tr><td class="tc-id">TC-03-02</td><td>정상 등록</td><td>필수 항목을 입력 후 저장 버튼 클릭</td><td>신규 요구사항이 생성되고 목록에 즉시 반영된다</td><td class="ct-keep">mapping</td><td><span class="rs-ok">✅ 성공</span></td><td><span class="tool-tag">browser_type</span><span class="tool-tag">browser_click</span></td><td><span class="mcp-tag">Playwright MCP</span></td></tr>
+    <tr><td class="tc-id">TC-03-04</td><td>ID 자동 생성</td><td>신규 요구사항 등록 시</td><td>REQ 형식의 고유 ID가 자동으로 생성되어 부여된다</td><td class="ct-revise">update mapping</td><td><span class="rs-ok">✅ 성공</span></td><td><span class="tool-tag">browser_type</span><span class="tool-tag">browser_click</span></td><td><span class="mcp-tag">Playwright MCP</span></td></tr>
+    <tr><td class="tc-id">TC-03-05</td><td>요구사항 추가 버튼 클릭</td><td>"+추가하기" 버튼 클릭</td><td>요구사항 등록 입력 폼이 활성화된다</td><td class="ct-add">add mapping</td><td><span class="rs-ok">✅ 성공</span></td><td><span class="tool-tag">browser_type</span><span class="tool-tag">browser_click</span></td><td><span class="mcp-tag">Playwright MCP</span></td></tr>
+    <tr><td class="tc-id">TC-03-09</td><td>저장 API 요청 데이터 검증</td><td>저장 버튼 클릭 시 전송되는 API(POST) 파라미터 확인</td><td>입력 데이터가 API로 올바르게 전달됨</td><td class="ct-add">add mapping</td><td><span class="rs-ok">✅ 성공</span></td><td><span class="tool-tag">browser_type</span><span class="tool-tag">browser_click</span></td><td><span class="mcp-tag">Playwright MCP</span></td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-coral">기능</span>
+    <span class="sec-title">TC-04 · 요구사항 삭제</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th><th style="width:80px">실행 결과</th><th style="width:170px">사용 도구</th><th style="width:100px">실행 방식</th></tr>
+    <tr><td class="tc-id">TC-04-01</td><td>단건 삭제</td><td>특정 데이터를 선택 후 삭제 버튼 클릭</td><td>해당 데이터가 삭제되고 목록에서 제거된다</td><td class="ct-keep">mapping</td><td><span class="rs-fail">❌ 실패</span></td><td><span class="tool-tag">browser_click</span></td><td><span class="ai-tag">AI 개입</span></td></tr>
+    <tr><td class="tc-id">TC-04-05</td><td>삭제 버튼 클릭</td><td>요구사항 항목 우측의 삭제 아이콘/버튼 클릭</td><td>삭제 확인 다이얼로그 표시</td><td class="ct-add">add mapping</td><td><span class="rs-fail">❌ 실패</span></td><td><span class="tool-tag">browser_click</span></td><td><span class="ai-tag">AI 개입</span></td></tr>
+    <tr><td class="tc-id">TC-04-06</td><td>삭제 확인 버튼 클릭</td><td>삭제 확인 다이얼로그에서 확인 버튼 클릭</td><td>선택된 요구사항이 실제로 삭제된다</td><td class="ct-add">add mapping</td><td><span class="rs-fail">❌ 실패</span></td><td><span class="tool-tag">browser_click</span></td><td><span class="ai-tag">AI 개입</span></td></tr>
+    <tr><td class="tc-id">TC-04-08</td><td>삭제 API 호출 파라미터 검증</td><td>삭제 버튼(및 확인) 클릭 후 API 호출 값 확인</td><td>삭제 대상 ID 목록이 API로 정확히 전송됨</td><td class="ct-add">add mapping</td><td><span class="rs-fail">❌ 실패</span></td><td><span class="tool-tag">browser_click</span></td><td><span class="ai-tag">AI 개입</span></td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-blue">기능</span>
+    <span class="sec-title">TC-05 · 상태 변경 및 액션</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th><th style="width:80px">실행 결과</th><th style="width:170px">사용 도구</th><th style="width:100px">실행 방식</th></tr>
+    <tr><td class="tc-id">TC-05-02</td><td>저장 기능</td><td>값을 수정한 후 저장 버튼 클릭</td><td>변경된 내용이 정상적으로 저장된다</td><td class="ct-revise">update mapping</td><td><span class="rs-ok">✅ 성공</span></td><td><span class="tool-tag">browser_type</span><span class="tool-tag">browser_click</span></td><td><span class="mcp-tag">Playwright MCP</span></td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-purple">기능</span>
+    <span class="sec-title">TC-06 · 화면 이동 및 전환</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th><th style="width:80px">실행 결과</th><th style="width:170px">사용 도구</th><th style="width:100px">실행 방식</th></tr>
+
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-teal">기능</span>
+    <span class="sec-title">TC-07 · 결과 활용</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th><th style="width:80px">실행 결과</th><th style="width:170px">사용 도구</th><th style="width:100px">실행 방식</th></tr>
+    <tr><td class="tc-id">TC-07-01</td><td>Excel 다운로드</td><td>Excel 다운로드 버튼 클릭</td><td>현재 조회된 데이터가 포함된 파일이 다운로드된다</td><td class="ct-keep">mapping</td><td><span class="rs-ok">✅ 성공</span></td><td>—</td><td><span class="mcp-tag">Playwright MCP</span></td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-gray">삭제 후보</span>
+    <span class="sec-title">TC-99 · 기존 TC 삭제 후보</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th><th style="width:80px">실행 결과</th><th style="width:170px">사용 도구</th><th style="width:100px">실행 방식</th></tr>
+
+  </table>
+  </div>
+</div>
+</div>
+<script>
+function toggle(header) {
+  const body = header.nextElementSibling;
+  const arrow = header.querySelector('.arrow');
+  const isOpen = body.classList.contains('open');
+  body.classList.toggle('open', !isOpen);
+  arrow.classList.toggle('open', !isOpen);
+}
+</script>

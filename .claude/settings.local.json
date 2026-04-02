@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E \"\\\\.\\(py|js|ts|json|txt|md|yml|yaml\\)$\")",
+      "Bash(python3:*)",
+      "Bash(python -c \"import json,sys; data=json.load\\(sys.stdin\\); actions=next\\(iter\\(data.values\\(\\)\\)\\); [print\\(f''''{a[\"\"action_sequence\"\"]:3}. {a[\"\"action_type\"\"]:10} | {a.get\\(\"\"description\"\",\"\"\"\"\\)[:60]}''''\\) for a in actions[:25]]\")",
+      "Bash(python -c \"import json,sys; data=json.load\\(sys.stdin\\); actions=next\\(iter\\(data.values\\(\\)\\)\\); [print\\(f''''{a[\"\"action_sequence\"\"]:3}. {a[\"\"action_type\"\"]:10} | {a.get\\(\"\"description\"\",\"\"\"\"\\)[:60]}''''\\) for a in actions]\")",
+      "Bash(python -c \":*)",
+      "Bash(set AI_SERVER_BASE=http://127.0.0.1:8001)",
+      "Bash(python scripts/test_login_from_json.py)",
+      "Bash(python:*)"
+    ]
+  }
+}

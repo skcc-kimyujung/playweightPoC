@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep:*)",
+      "Bash(dir \"D:\\\\workspace\\\\McpPoc\\\\ai-server\\\\docs\\\\updatejson\")",
+      "Bash(python -c \"import json; d=json.load\\(open\\(''D:/workspace/McpPoc/ai-server/docs/updatejson/chunks_202603191715.json'', encoding=''utf-8''\\)\\); print\\(type\\(d\\)\\); print\\(list\\(d.keys\\(\\)\\) if isinstance\\(d, dict\\) else ''list''\\); tc=d.get\\(''tc_catalog'', {}\\); print\\(''tc_catalog keys:'', list\\(tc.keys\\(\\)\\)\\); secs=tc.get\\(''sections'', []\\); print\\(''sections count:'', len\\(secs\\)\\); print\\(''first section sample:'', json.dumps\\(secs[0] if secs else {}, ensure_ascii=False\\)[:300]\\)\")",
+      "Bash(python -c \"import json; d=json.load\\(open\\(''D:/workspace/McpPoc/ai-server/docs/updatejson/chunks_202603191715.json'', encoding=''utf-8''\\)\\); print\\(len\\(d\\), ''items''\\); print\\(json.dumps\\(d[0], ensure_ascii=False\\)[:500]\\)\")",
+      "Bash(python -c \":*)"
+    ]
+  }
+}

@@ -1,0 +1,540 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - img "LOGO" [ref=e137] [cursor=pointer]
+          - button [ref=e6] [cursor=pointer]:
+            - img [ref=e7]
+        - combobox "프로젝트를 선택하세요" [ref=e140] [cursor=pointer]:
+          - generic [ref=e141]: PIMS-BOX-0003
+          - img [ref=e142]
+        - navigation [ref=e144]:
+          - link "대시보드" [ref=e145] [cursor=pointer]:
+            - /url: /ko
+            - generic [ref=e146]:
+              - img [ref=e147]
+              - generic [ref=e151]: 대시보드
+          - button "내 작업" [ref=e152] [cursor=pointer]:
+            - generic [ref=e153]:
+              - img [ref=e154]
+              - text: 내 작업
+          - button "일정 관리" [ref=e157] [cursor=pointer]:
+            - generic [ref=e158]:
+              - img [ref=e159]
+              - text: 일정 관리
+          - button "공정상세 관리" [ref=e161] [cursor=pointer]:
+            - generic [ref=e162]:
+              - img [ref=e163]
+              - text: 공정상세 관리
+          - button "분석" [active] [ref=e899] [cursor=pointer]:
+            - generic [ref=e900]:
+              - img [ref=e915]
+              - text: 분석
+          - link "요구사항 정의" [ref=e917] [cursor=pointer]:
+            - /url: /ko/process-management/analyze/41715
+            - generic [ref=e918]:
+              - img [ref=e919]
+              - generic [ref=e921]: 요구사항 정의
+          - button "설계" [ref=e903] [cursor=pointer]:
+            - generic [ref=e904]:
+              - img [ref=e905]
+              - text: 설계
+          - button "개발" [ref=e907] [cursor=pointer]:
+            - generic [ref=e908]:
+              - img [ref=e909]
+              - text: 개발
+          - button "테스트" [ref=e911] [cursor=pointer]:
+            - generic [ref=e912]:
+              - img [ref=e913]
+              - text: 테스트
+          - button "품질 관리" [ref=e167] [cursor=pointer]:
+            - generic [ref=e168]:
+              - img [ref=e169]
+              - text: 품질 관리
+          - link "생산성 관리" [ref=e171] [cursor=pointer]:
+            - /url: ""
+            - generic [ref=e172]:
+              - img [ref=e173]
+              - generic [ref=e176]: 생산성 관리
+          - button "위험 관리" [ref=e177] [cursor=pointer]:
+            - generic [ref=e178]:
+              - img [ref=e179]
+              - text: 위험 관리
+          - button "의사소통 관리" [ref=e181] [cursor=pointer]:
+            - generic [ref=e182]:
+              - img [ref=e183]
+              - text: 의사소통 관리
+          - button "프로젝트 관리" [ref=e186] [cursor=pointer]:
+            - generic [ref=e187]:
+              - img [ref=e188]
+              - text: 프로젝트 관리
+          - button "사용자 관리" [ref=e191] [cursor=pointer]:
+            - generic [ref=e192]:
+              - img [ref=e193]
+              - text: 사용자 관리
+          - button "시스템 관리" [ref=e196] [cursor=pointer]:
+            - generic [ref=e197]:
+              - img [ref=e198]
+              - text: 시스템 관리
+      - generic [ref=e201]:
+        - button "AI 작업실 더 똑똑하게! 저와 함께 작업해요!" [ref=e203] [cursor=pointer]:
+          - img [ref=e204]
+          - generic [ref=e209]:
+            - generic [ref=e210]: AI 작업실
+            - generic [ref=e211]: 더 똑똑하게! 저와 함께 작업해요!
+        - generic [ref=e213]:
+          - generic [ref=e214]:
+            - generic [ref=e215] [cursor=pointer]:
+              - generic [ref=e216]: 남은 프로젝트 일수
+              - generic [ref=e217]: D-273
+            - img [ref=e218]
+            - img [ref=e221]
+          - generic [ref=e223] [cursor=pointer]:
+            - generic [ref=e224]:
+              - progressbar [ref=e225]
+              - progressbar [ref=e227]
+              - progressbar [ref=e229]
+              - progressbar [ref=e231]
+            - generic [ref=e233]:
+              - generic [ref=e234]: 분석
+              - generic [ref=e235]: 개발
+              - generic [ref=e236]: 테스트
+              - generic [ref=e237]: 설계
+    - separator [ref=e115]
+    - generic [ref=e116]:
+      - banner [ref=e117]:
+        - generic [ref=e118]:
+          - generic [ref=e238] [cursor=pointer]:
+            - generic [ref=e239]: 곽민성2
+            - generic [ref=e241]: PM
+            - generic [ref=e243]: PMO
+            - generic [ref=e245]: PL
+            - generic [ref=e247]: 멤버
+            - generic [ref=e249]: 현장관리
+            - generic [ref=e251]: DAVIS 프로젝트 관리자
+          - button [ref=e119] [cursor=pointer]:
+            - img [ref=e120]
+          - button [ref=e123] [cursor=pointer]:
+            - img [ref=e124]
+          - button [ref=e127] [cursor=pointer]:
+            - img [ref=e128]
+      - main [ref=e134]:
+        - generic [ref=e135]:
+          - generic [ref=e253]:
+            - paragraph [ref=e254]: 곽민성님,
+            - paragraph [ref=e255]: 오늘도 활기찬 하루 보내세요!
+          - generic [ref=e256]:
+            - tablist [ref=e258]:
+              - tab "기본 대시보드" [selected] [ref=e259] [cursor=pointer]
+              - tab "기본 대시보드" [ref=e260] [cursor=pointer]
+              - button [ref=e261] [cursor=pointer]:
+                - img [ref=e262]
+            - generic [ref=e263]:
+              - button "편집모드" [ref=e264] [cursor=pointer]:
+                - img [ref=e265]
+                - text: 편집모드
+              - button "카드 추가" [ref=e269] [cursor=pointer]:
+                - img [ref=e270]
+                - text: 카드 추가
+          - generic [ref=e272]:
+            - button "서브프로젝트별 진척률 관리,개발 (이)가 가장 앞서나가고 있어요! 모든 서브프로젝트의 평균 진척률 대비 0.00% 앞서 나가고 있습니다. 관리,개발 (이)가 가장 뒤처지고 있어요! 모든 서브프로젝트의 평균 진척률 대비 0.00% 뒤처지고 있습니다. 서브프로젝트 전체 계획 진척률 실제 진척률" [disabled] [ref=e273]:
+              - generic [ref=e274]:
+                - heading "서브프로젝트별 진척률" [level=3] [ref=e276]
+                - generic [ref=e278]:
+                  - generic [ref=e279]:
+                    - generic [ref=e281]:
+                      - generic [ref=e282]:
+                        - generic [ref=e283]:
+                          - generic [ref=e284]: 관리,개발
+                          - generic [ref=e285]: (이)가 가장 앞서나가고 있어요!
+                        - generic [ref=e286]: 모든 서브프로젝트의 평균 진척률 대비 0.00% 앞서 나가고 있습니다.
+                      - generic [ref=e287]:
+                        - generic [ref=e288]:
+                          - generic [ref=e289]: 관리,개발
+                          - generic [ref=e290]: (이)가 가장 뒤처지고 있어요!
+                        - generic [ref=e291]: 모든 서브프로젝트의 평균 진척률 대비 0.00% 뒤처지고 있습니다.
+                    - generic [ref=e292]:
+                      - button "서브프로젝트 전체" [disabled] [ref=e294] [cursor=pointer]:
+                        - generic [ref=e295]: 서브프로젝트 전체
+                        - img [ref=e296]
+                      - tablist [disabled] [ref=e299]:
+                        - tab [disabled] [selected] [ref=e300] [cursor=pointer]:
+                          - img [ref=e302]
+                        - tab [disabled] [ref=e304] [cursor=pointer]:
+                          - img [ref=e305]
+                  - generic [ref=e311]:
+                    - application [disabled] [ref=e312]:
+                      - generic [ref=e316]:
+                        - generic [ref=e320]: 관리
+                        - generic [ref=e324]: 개발
+                      - generic [ref=e326]:
+                        - generic [ref=e328]: "0"
+                        - generic [ref=e330]: "20"
+                        - generic [ref=e332]: "40"
+                        - generic [ref=e334]: "60"
+                        - generic [ref=e336]: "80"
+                        - generic [ref=e338]: "100"
+                    - generic [ref=e347]:
+                      - generic [ref=e348]: 계획 진척률
+                      - generic [ref=e350]: 실제 진척률
+            - button "진척률 추이 더보기 2025.04.01 - 2026.12.31 전체 기간 서브프로젝트 전체 계획 진척률 실제 진척률" [disabled] [ref=e352]:
+              - generic [ref=e353]:
+                - generic [ref=e354]:
+                  - heading "진척률 추이" [level=3] [ref=e355]
+                  - generic [ref=e357] [cursor=pointer]: 더보기
+                - generic [ref=e359]:
+                  - generic [ref=e360]:
+                    - generic [ref=e361]:
+                      - button "2025.04.01 - 2026.12.31" [disabled] [ref=e362]:
+                        - text: 2025.04.01 - 2026.12.31
+                        - img [ref=e363]
+                      - combobox [disabled] [ref=e366] [cursor=pointer]:
+                        - generic [ref=e367]:
+                          - generic: 주별
+                        - img [ref=e368]
+                      - generic [ref=e370]:
+                        - generic [ref=e371]:
+                          - checkbox "전체 기간" [checked] [disabled] [ref=e372] [cursor=pointer]:
+                            - generic:
+                              - img
+                          - generic [ref=e373] [cursor=pointer]: 전체 기간
+                        - button [disabled] [ref=e374] [cursor=pointer]:
+                          - img [ref=e375]
+                    - generic [ref=e378]:
+                      - button "서브프로젝트 전체" [disabled] [ref=e379] [cursor=pointer]:
+                        - generic [ref=e380]: 서브프로젝트 전체
+                        - img [ref=e381]
+                      - tablist [disabled] [ref=e384]:
+                        - tab [disabled] [selected] [ref=e385] [cursor=pointer]:
+                          - img [ref=e387]
+                        - tab [disabled] [ref=e389] [cursor=pointer]:
+                          - img [ref=e390]
+                  - generic [ref=e395]:
+                    - application [disabled] [ref=e396]:
+                      - generic [ref=e400]:
+                        - generic [ref=e405]:
+                          - paragraph [ref=e406]: 5월
+                          - paragraph [ref=e407]: 5주차
+                        - generic [ref=e412]:
+                          - paragraph [ref=e413]: 6월
+                          - paragraph [ref=e414]: 13주차
+                        - generic [ref=e419]:
+                          - paragraph [ref=e420]: 8월
+                          - paragraph [ref=e421]: 21주차
+                        - generic [ref=e426]:
+                          - paragraph [ref=e427]: 10월
+                          - paragraph [ref=e428]: 29주차
+                        - generic [ref=e433]:
+                          - paragraph [ref=e434]: 12월
+                          - paragraph [ref=e435]: 36주차
+                        - generic [ref=e440]:
+                          - paragraph [ref=e441]: 2월
+                          - paragraph [ref=e442]: 44주차
+                        - generic [ref=e447]:
+                          - paragraph [ref=e448]: 3월
+                          - paragraph [ref=e449]: 52주차
+                        - generic [ref=e454]:
+                          - paragraph [ref=e455]: 5월
+                          - paragraph [ref=e456]: 60주차
+                        - generic [ref=e461]:
+                          - paragraph [ref=e462]: 7월
+                          - paragraph [ref=e463]: 68주차
+                        - generic [ref=e468]:
+                          - paragraph [ref=e469]: 9월
+                          - paragraph [ref=e470]: 76주차
+                        - generic [ref=e475]:
+                          - paragraph [ref=e476]: 11월
+                          - paragraph [ref=e477]: 83주차
+                        - generic [ref=e482]:
+                          - paragraph [ref=e483]: 12월
+                          - paragraph [ref=e484]: 91주차
+                      - generic [ref=e486]:
+                        - generic [ref=e488]: "0"
+                        - generic [ref=e490]: "20"
+                        - generic [ref=e492]: "40"
+                        - generic [ref=e494]: "60"
+                        - generic [ref=e496]: "80"
+                        - generic [ref=e498]: "100"
+                      - generic [ref=e500]:
+                        - generic [ref=e501]: "0"
+                        - generic [ref=e502]: "0"
+                        - generic [ref=e503]: "0"
+                        - generic [ref=e504]: "0"
+                        - generic [ref=e505]: "0"
+                        - generic [ref=e506]: "0"
+                        - generic [ref=e507]: "0"
+                        - generic [ref=e508]: "0"
+                        - generic [ref=e509]: "0"
+                        - generic [ref=e510]: "0"
+                        - generic [ref=e511]: "0"
+                        - generic [ref=e512]: "0"
+                      - generic [ref=e514]:
+                        - generic [ref=e515]: "0"
+                        - generic [ref=e516]: "0"
+                        - generic [ref=e517]: "0"
+                        - generic [ref=e518]: "0"
+                        - generic [ref=e519]: "0"
+                        - generic [ref=e520]: "0"
+                        - generic [ref=e521]: "0"
+                    - generic [ref=e523]:
+                      - generic [ref=e524]: 계획 진척률
+                      - generic [ref=e526]: 실제 진척률
+            - button "내 작업 더보기 서브프로젝트 전체 작업명 작업 상태 현재 단계 예상 완료일 프로젝트 등록 지연 작업 0% 2025.04.25 프로젝트 등록 지연 작업 0% 2025.04.25 규모 산정 지연 작업 0% 2025.04.30 규모 산정 지연 작업 0% 2025.04.30 사업범위 정의 및 상세화 지연 작업 0% 2025.04.30" [disabled] [ref=e528]:
+              - generic [ref=e529]:
+                - generic [ref=e530]:
+                  - heading "내 작업" [level=3] [ref=e531]
+                  - generic [ref=e533] [cursor=pointer]: 더보기
+                - generic [ref=e535]:
+                  - generic [ref=e536]:
+                    - button "서브프로젝트 전체" [disabled] [ref=e537] [cursor=pointer]:
+                      - generic [ref=e538]: 서브프로젝트 전체
+                      - img [ref=e539]
+                    - combobox [disabled] [ref=e541] [cursor=pointer]:
+                      - generic:
+                        - generic:
+                          - paragraph: 일정 계획
+                      - img [ref=e542]
+                  - generic [ref=e544]:
+                    - generic [ref=e545]:
+                      - generic [ref=e546]: 작업명
+                      - generic [ref=e547]: 작업 상태
+                      - generic [ref=e548]: 현재 단계
+                      - generic [ref=e549]: 예상 완료일
+                    - generic [ref=e550]:
+                      - generic [ref=e551] [cursor=pointer]:
+                        - generic [ref=e552]: 프로젝트 등록
+                        - generic [ref=e556]: 지연
+                        - generic [ref=e557]:
+                          - img [ref=e559]
+                          - paragraph [ref=e562]: 작업 0%
+                        - generic [ref=e563]: 2025.04.25
+                      - generic [ref=e564] [cursor=pointer]:
+                        - generic [ref=e565]: 프로젝트 등록
+                        - generic [ref=e569]: 지연
+                        - generic [ref=e570]:
+                          - img [ref=e572]
+                          - paragraph [ref=e575]: 작업 0%
+                        - generic [ref=e576]: 2025.04.25
+                      - generic [ref=e577] [cursor=pointer]:
+                        - generic [ref=e578]: 규모 산정
+                        - generic [ref=e582]: 지연
+                        - generic [ref=e583]:
+                          - img [ref=e585]
+                          - paragraph [ref=e588]: 작업 0%
+                        - generic [ref=e589]: 2025.04.30
+                      - generic [ref=e590] [cursor=pointer]:
+                        - generic [ref=e591]: 규모 산정
+                        - generic [ref=e595]: 지연
+                        - generic [ref=e596]:
+                          - img [ref=e598]
+                          - paragraph [ref=e601]: 작업 0%
+                        - generic [ref=e602]: 2025.04.30
+                      - generic [ref=e603] [cursor=pointer]:
+                        - generic [ref=e604]: 사업범위 정의 및 상세화
+                        - generic [ref=e608]: 지연
+                        - generic [ref=e609]:
+                          - img [ref=e611]
+                          - paragraph [ref=e614]: 작업 0%
+                        - generic [ref=e615]: 2025.04.30
+            - button "승인을 기다리는 작업 더보기 서브프로젝트 전체 데이터가 없습니다" [disabled] [ref=e616]:
+              - generic [ref=e617]:
+                - generic [ref=e618]:
+                  - heading "승인을 기다리는 작업" [level=3] [ref=e619]
+                  - generic [ref=e621] [cursor=pointer]: 더보기
+                - generic [ref=e623]:
+                  - button "서브프로젝트 전체" [disabled] [ref=e625] [cursor=pointer]:
+                    - generic [ref=e626]: 서브프로젝트 전체
+                    - img [ref=e627]
+                  - generic [ref=e630]:
+                    - img [ref=e631]
+                    - paragraph [ref=e636]: 데이터가 없습니다
+          - generic [ref=e637]:
+            - generic [ref=e638]:
+              - button "공지사항 등록된 글이 없습니다." [disabled] [ref=e639]:
+                - generic [ref=e640]:
+                  - heading "공지사항" [level=3] [ref=e642]
+                  - generic [ref=e646]:
+                    - img [ref=e647]
+                    - paragraph [ref=e652]: 등록된 글이 없습니다.
+              - button "댓글 작성 순위 데이터가 없습니다" [disabled] [ref=e653]:
+                - generic [ref=e654]:
+                  - heading "댓글 작성 순위" [level=3] [ref=e656]
+                  - generic [ref=e658]:
+                    - generic [ref=e659]:
+                      - tablist [disabled] [ref=e661]:
+                        - tab "사용자별" [disabled] [selected] [ref=e662] [cursor=pointer]
+                        - tab "작업별" [disabled] [ref=e663] [cursor=pointer]
+                      - tablist [disabled] [ref=e665]:
+                        - tab "주간" [disabled] [selected] [ref=e666] [cursor=pointer]
+                        - tab "월간" [disabled] [ref=e667] [cursor=pointer]
+                    - generic [ref=e670]:
+                      - img [ref=e671]
+                      - paragraph [ref=e676]: 데이터가 없습니다
+              - button "월간 캘린더 더보기 2026년 4월 Month View" [disabled] [ref=e677]:
+                - generic [ref=e678]:
+                  - generic [ref=e679]:
+                    - heading "월간 캘린더" [level=3] [ref=e680]
+                    - generic [ref=e682] [cursor=pointer]: 더보기
+                  - generic [ref=e684]:
+                    - generic [ref=e685]:
+                      - generic [ref=e686]: 2026년 4월
+                      - generic [ref=e688]:
+                        - button [disabled] [ref=e689] [cursor=pointer]:
+                          - img [ref=e690]
+                        - button [disabled] [ref=e692] [cursor=pointer]:
+                          - img [ref=e693]
+                    - table "Month View" [ref=e696]:
+                      - row "일 월 화 수 목 금 토" [disabled] [ref=e697]:
+                        - columnheader "일" [disabled] [ref=e699]
+                        - columnheader "월" [disabled] [ref=e701]
+                        - columnheader "화" [disabled] [ref=e703]
+                        - columnheader "수" [disabled] [ref=e705]
+                        - columnheader "목" [disabled] [ref=e707]
+                        - columnheader "금" [disabled] [ref=e709]
+                        - columnheader "토" [disabled] [ref=e711]
+                      - rowgroup [ref=e712]:
+                        - row "29 30 31 01 02 03 04" [disabled]:
+                          - generic:
+                            - cell "29":
+                              - cell "29"
+                            - cell "30":
+                              - cell "30"
+                            - cell "31":
+                              - cell "31"
+                            - cell "01":
+                              - cell "01"
+                            - cell "02":
+                              - cell "02"
+                            - cell "03":
+                              - cell "03"
+                            - cell "04":
+                              - cell "04"
+                      - rowgroup [ref=e721]:
+                        - row "05 06 07 08 09 10 11" [disabled]:
+                          - generic:
+                            - cell "05":
+                              - cell "05"
+                            - cell "06":
+                              - cell "06"
+                            - cell "07":
+                              - cell "07"
+                            - cell "08":
+                              - cell "08"
+                            - cell "09":
+                              - cell "09"
+                            - cell "10":
+                              - cell "10"
+                            - cell "11":
+                              - cell "11"
+                      - rowgroup [ref=e730]:
+                        - row "12 13 14 15 16 17 18" [disabled]:
+                          - generic:
+                            - cell "12":
+                              - cell "12"
+                            - cell "13":
+                              - cell "13"
+                            - cell "14":
+                              - cell "14"
+                            - cell "15":
+                              - cell "15"
+                            - cell "16":
+                              - cell "16"
+                            - cell "17":
+                              - cell "17"
+                            - cell "18":
+                              - cell "18"
+                      - rowgroup [ref=e739]:
+                        - row "19 20 21 22 23 24 25" [disabled]:
+                          - generic:
+                            - cell "19":
+                              - cell "19"
+                            - cell "20":
+                              - cell "20"
+                            - cell "21":
+                              - cell "21"
+                            - cell "22":
+                              - cell "22"
+                            - cell "23":
+                              - cell "23"
+                            - cell "24":
+                              - cell "24"
+                            - cell "25":
+                              - cell "25"
+                      - rowgroup [ref=e748]:
+                        - row "26 27 28 29 30 01 02 휴무일" [disabled]:
+                          - generic:
+                            - cell "26":
+                              - cell "26"
+                            - cell "27":
+                              - cell "27"
+                            - cell "28":
+                              - cell "28"
+                            - cell "29":
+                              - cell "29"
+                            - cell "30":
+                              - cell "30"
+                            - cell "01":
+                              - cell "01"
+                            - cell "02":
+                              - cell "02"
+                          - generic [ref=e763]: 휴무일
+            - generic [ref=e764]:
+              - button "일간 캘린더 더보기 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00" [disabled] [ref=e765]:
+                - generic [ref=e766]:
+                  - generic [ref=e767]:
+                    - heading "일간 캘린더" [level=3] [ref=e768]
+                    - generic [ref=e770] [cursor=pointer]: 더보기
+                  - generic [ref=e777]:
+                    - generic:
+                      - generic:
+                        - rowgroup:
+                          - row [disabled]
+                    - generic [ref=e778]:
+                      - generic:
+                        - generic [ref=e779]: 09:00
+                        - generic [ref=e780]: 09:30
+                        - generic [ref=e781]: 10:00
+                        - generic [ref=e782]: 10:30
+                        - generic [ref=e783]: 11:00
+                        - generic [ref=e784]: 11:30
+                        - generic [ref=e785]: 12:00
+                        - generic [ref=e786]: 12:30
+                        - generic [ref=e787]: 13:00
+                        - generic [ref=e788]: 13:30
+                        - generic [ref=e789]: 14:00
+                        - generic [ref=e790]: 14:30
+                        - generic [ref=e791]: 15:00
+                        - generic [ref=e792]: 15:30
+                        - generic [ref=e793]: 16:00
+                        - generic [ref=e794]: 16:30
+                        - generic [ref=e795]: 17:00
+                        - generic [ref=e796]: 17:30
+                        - generic [ref=e797]: 18:00
+              - button "Q&A게시판 등록된 글이 없습니다." [disabled] [ref=e856]:
+                - generic [ref=e857]:
+                  - heading "Q&A게시판" [level=3] [ref=e859]
+                  - generic [ref=e863]:
+                    - img [ref=e864]
+                    - paragraph [ref=e869]: 등록된 글이 없습니다.
+              - button "받은 순위 데이터가 없습니다" [disabled] [ref=e870]:
+                - generic [ref=e871]:
+                  - heading "받은 순위" [level=3] [ref=e873]:
+                    - img [ref=e874]
+                    - text: 받은 순위
+                  - generic [ref=e877]:
+                    - generic [ref=e878]:
+                      - tablist [disabled] [ref=e880]:
+                        - tab "사용자별" [disabled] [selected] [ref=e881] [cursor=pointer]
+                        - tab "작업별" [disabled] [ref=e882] [cursor=pointer]
+                      - tablist [disabled] [ref=e884]:
+                        - tab "주간" [disabled] [selected] [ref=e885] [cursor=pointer]
+                        - tab "월간" [disabled] [ref=e886] [cursor=pointer]
+                    - generic [ref=e889]:
+                      - img [ref=e890]
+                      - paragraph [ref=e895]: 데이터가 없습니다
+          - status [ref=e896]
+  - region "Notifications (F8)":
+    - list
+  - alert [ref=e897]
+  - generic [ref=e898]: 2025.05.04

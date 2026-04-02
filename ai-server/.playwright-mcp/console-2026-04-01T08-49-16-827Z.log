@@ -1,0 +1,14 @@
+[      83ms] [ERROR] TypeError: Failed to fetch
+    at C.open (https://npims.skax.co.kr/_next/static/chunks/302-1ed80055285e4361.js:5:6431)
+    at K (https://npims.skax.co.kr/_next/static/chunks/302-1ed80055285e4361.js:5:11055)
+    at new j (https://npims.skax.co.kr/_next/static/chunks/302-1ed80055285e4361.js:5:11164)
+    at https://npims.skax.co.kr/_next/static/chunks/app/%5Blocale%5D/(auth)/layout-b2843bb652ec8fcc.js:1:49837
+    at aW (https://npims.skax.co.kr/_next/static/chunks/30b9e582-1541d4cc128b515c.js:1:73245)
+    at oe (https://npims.skax.co.kr/_next/static/chunks/30b9e582-1541d4cc128b515c.js:1:84686)
+    at ol (https://npims.skax.co.kr/_next/static/chunks/30b9e582-1541d4cc128b515c.js:1:85324)
+    at or (https://npims.skax.co.kr/_next/static/chunks/30b9e582-1541d4cc128b515c.js:1:85208)
+    at ol (https://npims.skax.co.kr/_next/static/chunks/30b9e582-1541d4cc128b515c.js:1:86269)
+    at or (https://npims.skax.co.kr/_next/static/chunks/30b9e582-1541d4cc128b515c.js:1:85208) @ https://npims.skax.co.kr/_next/static/chunks/34-b57437eaa6de523c.js:0
+[   31788ms] [WARNING] Blocked aria-hidden on an element because its descendant retained focus. The focus must not be hidden from assistive technology users. Avoid using aria-hidden on a focused element or its ancestor. Consider using the inert attribute instead, which will also prevent focus. For more details, see the aria-hidden section of the WAI-ARIA specification at https://w3c.github.io/aria/#aria-hidden.
+Element with focus: <button.inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed h-fit disabled:opacity-50 bg-primary-normal text-primary-foreground hover:bg-primary-heavy disabled:bg-primary-disabled px-3 py-1.5 gap-1.5 min-h-9>
+Ancestor with aria-hidden: <div.flex w-full data-[panel-group-direction=vertical]:flex-col h-full max-h-screen items-stretch> @ https://npims.skax.co.kr/ko/process-management/analyze/41715:0

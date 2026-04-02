@@ -1,0 +1,24 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic:
+          - img "LOGO"
+        - button [ref=e6] [cursor=pointer]:
+          - img [ref=e7]
+      - generic [ref=e14]:
+        - navigation
+    - separator [ref=e115]
+    - generic [ref=e116]:
+      - banner [ref=e117]:
+        - generic [ref=e118]:
+          - button [ref=e119] [cursor=pointer]:
+            - img [ref=e120]
+          - button [ref=e123] [cursor=pointer]:
+            - img [ref=e124]
+          - button [ref=e127] [cursor=pointer]:
+            - img [ref=e128]
+      - main [ref=e134]
+  - region "Notifications (F8)":
+    - list
+  - alert [ref=e136]

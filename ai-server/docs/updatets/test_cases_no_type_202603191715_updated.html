@@ -1,0 +1,142 @@
+<style>
+* { box-sizing: border-box; }
+.wrap { padding: 16px 0; font-size: 14px; color: var(--color-text-primary); }
+.section { margin-bottom: 20px; border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); overflow: hidden; }
+.sec-header { display: flex; align-items: center; gap: 10px; padding: 12px 16px; background: var(--color-background-secondary); cursor: pointer; user-select: none; }
+.sec-header:hover { background: var(--color-background-tertiary); }
+.sec-badge { font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: 99px; }
+.badge-purple { background: #EEEDFE; color: #3C3489; }
+.badge-teal   { background: #E1F5EE; color: #085041; }
+.badge-amber  { background: #FAEEDA; color: #633806; }
+.badge-coral  { background: #FAECE7; color: #712B13; }
+.badge-blue   { background: #E6F1FB; color: #0C447C; }
+@media (prefers-color-scheme: dark) {
+  .badge-purple { background: #26215C; color: #CECBF6; }
+  .badge-teal   { background: #04342C; color: #9FE1CB; }
+  .badge-amber  { background: #412402; color: #FAC775; }
+  .badge-coral  { background: #4A1B0C; color: #F5C4B3; }
+  .badge-blue   { background: #042C53; color: #B5D4F4; }
+}
+.sec-title { font-weight: 500; font-size: 14px; flex: 1; }
+.arrow { transition: transform .2s; font-size: 12px; color: var(--color-text-secondary); }
+.arrow.open { transform: rotate(90deg); }
+.tc-table { width: 100%; border-collapse: collapse; }
+.tc-table th { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); padding: 8px 14px; text-align: left; border-bottom: 1px solid var(--color-border-tertiary); background: var(--color-background-secondary); }
+.tc-table td { font-size: 12px; padding: 9px 14px; border-bottom: 1px solid var(--color-border-tertiary); vertical-align: top; line-height: 1.5; }
+.tc-table tr:last-child td { border-bottom: none; }
+.tc-table tr:hover td { background: var(--color-background-secondary); }
+.tc-id { color: var(--color-text-secondary); font-family: var(--font-mono); font-size: 11px; }
+.body-content { display: none; }
+.body-content.open { display: block; }
+.cov-covered { background: #d1fae5; color: #065f46; border-radius: 99px; padding: 1px 6px; font-size: 10px; white-space: nowrap; }
+.cov-partial  { background: #fef3c7; color: #92400e; border-radius: 99px; padding: 1px 6px; font-size: 10px; white-space: nowrap; }
+.cov-not      { background: #f3f4f6; color: #6b7280; border-radius: 99px; padding: 1px 6px; font-size: 10px; white-space: nowrap; }
+.ct-keep   { color: #6b7280; font-size: 10px; }
+.ct-revise { color: #2563eb; font-size: 10px; font-weight: 600; }
+.ct-add    { color: #059669; font-size: 10px; font-weight: 600; }
+.ct-remove { color: #dc2626; font-size: 10px; font-weight: 600; }
+</style>
+<div class="wrap">
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-teal">기능</span>
+    <span class="sec-title">TC-00 · 로그인</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th></tr>
+    <tr><td class="tc-id">TC-00-01</td><td>정상 로그인</td><td>아이디·비밀번호 입력 후 로그인 버튼 클릭</td><td>대시보드로 이동, 로그인 성공</td><td class="ct-add">add mapping</td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-purple">기능</span>
+    <span class="sec-title">TC-01 · 목록 조회</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th></tr>
+    <tr><td class="tc-id">TC-01-01</td><td>전체 목록 로딩</td><td>요구사항 정의 페이지 진입 시</td><td>전체 N건 표시, 컬럼(서브프로젝트·ID·요구사항명·등록유형·요구사항유형·진행상태·도출단계·난이도·중요도·담당자·작업상태·현재단계) 정상 렌더링</td><td class="ct-keep">mapping</td></tr>
+    <tr><td class="tc-id">TC-01-06</td><td>공정상세 관리 메뉴 클릭 시 해당 페이지로 이동</td><td>좌측 메뉴에서 '공정상세 관리' 클릭</td><td>공정상세 관리 페이지 진입</td><td class="ct-add">add mapping</td></tr>
+    <tr><td class="tc-id">TC-01-07</td><td>분석 탭 클릭 시 목록 페이지로 이동</td><td>'분석' 탭 클릭</td><td>'분석' 탭 활성화, 목록 화면(요구사항 정의 포함) 표시</td><td class="ct-add">add mapping</td></tr>
+    <tr><td class="tc-id">TC-01-08</td><td>요구사항 정의 탭 클릭</td><td>상단 탭바에서 '요구사항 정의' 클릭</td><td>요구사항 목록 화면 노출 및 활성화</td><td class="ct-add">add mapping</td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-teal">기능</span>
+    <span class="sec-title">TC-02 · 검색 및 필터</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th></tr>
+
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-amber">기능</span>
+    <span class="sec-title">TC-03 · 요구사항 추가</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th></tr>
+    <tr><td class="tc-id">TC-03-01</td><td>추가 버튼 노출</td><td>목록 화면 접근</td><td>'+ 추가하기' 버튼 우측 상단 표시</td><td class="ct-revise">update mapping</td></tr>
+    <tr><td class="tc-id">TC-03-02</td><td>필수 필드 저장</td><td>요구사항명·서브프로젝트·등록유형 등 필수값 입력 후 저장하기 클릭</td><td>신규 REQ ID 자동 채번, 목록에 행 추가</td><td class="ct-keep">mapping</td></tr>
+    <tr><td class="tc-id">TC-03-03</td><td>필수 필드 누락</td><td>요구사항명 미입력 후 저장 시도</td><td>유효성 오류 메시지 표시, 저장 차단</td><td class="ct-revise">update mapping</td></tr>
+    <tr><td class="tc-id">TC-03-04</td><td>REQ ID 자동 채번 규칙</td><td>마지막 ID가 REQ-000016인 상태에서 추가</td><td>REQ-000017 채번</td><td class="ct-revise">update mapping</td></tr>
+    <tr><td class="tc-id">TC-03-07</td><td>'+ 추가하기' 버튼 클릭 시 폼 진입</td><td>'+ 추가하기' 버튼 클릭</td><td>요구사항 등록 폼 노출</td><td class="ct-add">add mapping</td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-coral">기능</span>
+    <span class="sec-title">TC-04 · 삭제</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th></tr>
+    <tr><td class="tc-id">TC-04-01</td><td>단건 삭제</td><td>행 체크 → 삭제 버튼 클릭 → 확인 다이얼로그에서 '삭제하기' 클릭</td><td>해당 행 삭제, 전체 건수 감소</td><td class="ct-keep">mapping</td></tr>
+    <tr><td class="tc-id">TC-04-07</td><td>삭제 버튼 클릭</td><td>요구사항 목록에서 삭제 버튼 클릭</td><td>삭제 다이얼로그 표시</td><td class="ct-add">add mapping</td></tr>
+    <tr><td class="tc-id">TC-04-08</td><td>삭제 다이얼로그에서 삭제하기 버튼 클릭</td><td>삭제 다이얼로그 내 '삭제하기' 버튼 클릭</td><td>선택 행 삭제, 목록에서 제거</td><td class="ct-add">add mapping</td></tr>
+  </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-header" onclick="toggle(this)">
+    <span class="sec-badge badge-blue">비기능</span>
+    <span class="sec-title">TC-05 · 탭·뷰 전환 및 내보내기</span>
+    <span class="arrow open">▶</span>
+  </div>
+  <div class="body-content open">
+  <table class="tc-table">
+    <tr><th style="width:80px">TC ID</th><th style="width:200px">테스트 항목</th><th>입력/조건</th><th>기대 결과</th><th style="width:90px">구분</th></tr>
+    <tr><td class="tc-id">TC-05-03</td><td>Excel 내보내기</td><td>목록 우측 Excel 아이콘 클릭</td><td>현재 목록 데이터 xlsx 다운로드</td><td class="ct-keep">mapping</td></tr>
+  </table>
+  </div>
+</div>
+</div>
+<script>
+function toggle(header) {
+  const body = header.nextElementSibling;
+  const arrow = header.querySelector('.arrow');
+  const isOpen = body.classList.contains('open');
+  body.classList.toggle('open', !isOpen);
+  arrow.classList.toggle('open', !isOpen);
+}
+</script>

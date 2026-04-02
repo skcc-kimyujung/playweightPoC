@@ -1,0 +1,30 @@
+[
+  {
+    "before_seq": 44,
+    "after_seq": 46,
+    "missing_cnt": 1,
+    "suspicion_level": "medium",
+    "estimated_missing": [
+      {
+        "action_type": "click",
+        "description": "엑셀 다운로드에 대한 추가 옵션(예: 다운로드 형식 선택) 클릭",
+        "reason": "POST 요청과 바로 엑셀 다운로드 사이에 옵션 선택 등 추가 조작이 있을 수 있음"
+      }
+    ],
+    "summary": "엑셀 다운로드 직전 파일 형식이나 범위 등 추가 옵션 선택 UI 조작이 누락되었을 가능성이 있습니다."
+  },
+  {
+    "before_seq": 59,
+    "after_seq": 61,
+    "missing_cnt": 1,
+    "suspicion_level": "medium",
+    "estimated_missing": [
+      {
+        "action_type": "click",
+        "description": "커스텀 입력 확인 버튼 또는 자동완성 리스트 아이템 클릭",
+        "reason": "직전 액션이 입력 필드(type), 직후가 저장하기 클릭이므로 입력 확정 또는 리스트 선택과 같은 중간 액션이 누락됐을 수 있음"
+      }
+    ],
+    "summary": "입력확정 또는 자동완성 항목 클릭과 같은 작은 UI 조작이 누락됐을 가능성이 중간 정도로 의심됨"
+  }
+]

@@ -1,0 +1,18 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - img "Full size image" [ref=e4]
+    - generic [ref=e6]:
+      - heading "반가워요!" [level=1] [ref=e7]
+      - paragraph [ref=e8]: 효율적인 프로젝트 관리를 위해 로그인하세요.
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: 아이디
+          - textbox "아이디 입력" [ref=e12]
+        - generic [ref=e13]:
+          - generic [ref=e14]: 비밀번호
+          - textbox "비밀번호 입력" [ref=e15]
+        - button "로그인" [ref=e16] [cursor=pointer]
+      - paragraph [ref=e18]:
+        - text: 비밀번호를 분실했다면
+        - button "비밀번호 초기화" [ref=e19] [cursor=pointer]
+  - alert [ref=e20]
